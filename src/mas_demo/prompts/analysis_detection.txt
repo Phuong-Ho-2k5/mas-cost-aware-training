@@ -18,7 +18,7 @@ repair_attempt (tùy chọn):
 
 # Output
 
-Trả về duy nhất một JSON object gồm 4 trường: `thought`, `evidence_epochs`, `reason`, `status`. Điền nội dung thực tế từ dữ liệu đầu vào cho mọi trường.
+Trả về duy nhất một JSON object gồm 4 trường: thought, evidence_epochs, reason, status. Điền nội dung thực tế từ dữ liệu đầu vào cho mọi trường.
 
 # Trường hỗ trợ
 
@@ -29,11 +29,11 @@ Trả về duy nhất một JSON object gồm 4 trường: `thought`, `evidence_
 
 # Quy tắc
 
-- Kiểm tra `window_summary.numerical_error` trước tiên: nếu `numerical_error` là `true` hoặc có giá trị `null`/`NaN` ở loss/accuracy (kể cả khi mới có 1 epoch) => BẮT BUỘC chọn `status="DIAGNOSED"` và viết `reason` nêu rõ bị tràn số `numerical_error` (loss/accuracy là `null`/`NaN`).
-- Nếu KHÔNG có `numerical_error` và chỉ có 1 epoch duy nhất với `train_loss`, `val_loss`, `val_accuracy` đều hữu hạn => chọn `status="ABSTAIN"` và viết `reason` rằng mới có 1 epoch nên chưa đủ dữ liệu xét xu hướng. Tuyệt đối không lấy hai metric khác nhau trong cùng 1 epoch để so sánh như hai epoch.
-- Khi có từ 2 epoch trở lên, dùng `window_summary` làm nguồn quyết định chính:
-  - Nếu `window_summary.stalled_window` là `true` HOẶC `window_summary.unstable_window` là `true` HOẶC có giá trị `null`/`NaN` ở loss/accuracy => BẮT BUỘC chọn `status="DIAGNOSED"` (tuyệt đối không tự so sánh chữ số thứ 5–16 sau dấu phẩy trong `recent_events` để bác bỏ `stalled_window=true`).
-  - Nếu cả `stalled_window` và `unstable_window` đều là `false` => chọn `status="ABSTAIN"`.
+- Kiểm tra window_summary.numerical_error trước tiên: nếu numerical_error là true hoặc có giá trị null/NaN ở loss/accuracy (kể cả khi mới có 1 epoch) => BẮT BUỘC chọn status="DIAGNOSED" và viết reason nêu rõ bị tràn số numerical_error (loss/accuracy là null/NaN).
+- Nếu KHÔNG có numerical_error và chỉ có 1 epoch duy nhất với train_loss, val_loss, val_accuracy đều hữu hạn => chọn status="ABSTAIN" và viết reason rằng mới có 1 epoch nên chưa đủ dữ liệu xét xu hướng. Tuyệt đối không lấy hai metric khác nhau trong cùng 1 epoch để so sánh như hai epoch.
+- Khi có từ 2 epoch trở lên, dùng window_summary làm nguồn quyết định chính:
+  - Nếu window_summary.stalled_window là true HOẶC window_summary.unstable_window là true HOẶC có giá trị null/NaN ở loss/accuracy => BẮT BUỘC chọn status="DIAGNOSED" (tuyệt đối không tự so sánh chữ số thứ 5–16 sau dấu phẩy trong recent_events để bác bỏ stalled_window=true).
+  - Nếu cả stalled_window và unstable_window đều là false => chọn status="ABSTAIN".
 - Chưa cần tìm nguyên nhân, không sinh hypothesis và không đề xuất trial. Một giá trị hyperparameter riêng lẻ không tự chứng minh lỗi.
 - val_accuracy là tỷ lệ (chênh 0.1 = 10 điểm phần trăm). Nếu chọn DIAGNOSED, phải viện dẫn các epoch có thật trong evidence.recent_events; nhận định biến động giữa hai epoch phải viện dẫn cả hai.
 - peak_vram_mb=null (khi chạy CPU), config_hash, branch_id, seconds và evidence.status không phải dấu hiệu bất thường.

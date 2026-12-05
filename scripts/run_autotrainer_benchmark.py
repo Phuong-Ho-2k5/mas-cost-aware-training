@@ -134,6 +134,7 @@ def main():
     parser.add_argument("--out-dir", default="artifacts/autotrainer_bench/pilot")
     parser.add_argument("--mode", choices=("baseline", "mas", "both"), default="mas")
     parser.add_argument("--pilot", action="store_true", help="Run 10 stratified pilot cases (2 per issue)")
+    parser.add_argument("--indices", default=None, help="Comma-separated 0-based indices into suite_manifest.json")
     parser.add_argument("--start", type=int, default=0)
     parser.add_argument("--limit", type=int, default=None)
     parser.add_argument("--max-epochs", type=int, default=None)
@@ -142,8 +143,14 @@ def main():
     args = parser.parse_args()
 
     suite = json.loads(Path(args.suite).read_text(encoding="utf-8"))
-    cases = select_pilot_10(suite["cases"]) if args.pilot else suite["cases"]
-    cases = cases[args.start : (args.start + args.limit if args.limit is not None else None)]
+    if args.indices:
+        idx_list = [int(x.strip()) for x in args.indices.split(",") if x.strip()]
+        cases = [suite["cases"][i] for i in idx_list]
+    elif args.pilot:
+        cases = select_pilot_10(suite["cases"])
+        cases = cases[args.start : (args.start + args.limit if args.limit is not None else None)]
+    else:
+        cases = suite["cases"][args.start : (args.start + args.limit if args.limit is not None else None)]
 
     out_root = Path(args.out_dir).resolve()
     out_root.mkdir(parents=True, exist_ok=True)

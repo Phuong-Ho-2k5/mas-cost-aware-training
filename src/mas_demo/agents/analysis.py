@@ -98,10 +98,8 @@ def _relevant_config_facts(config_facts, current_config, arch_summary=None):
     arch_flagged = bool(
         arch_summary and (arch_summary.get("exploding_activation") or arch_summary.get("vanishing_activation"))
     )
-    if not arch_flagged:
-        for name, default in (("hidden_activation", "keep"), ("use_batchnorm", False), ("weight_init", "keep")):
-            if getattr(current_config, name) == default:
-                irrelevant.add(name)
+    if not arch_flagged and getattr(current_config, "hidden_activation", "keep") == "keep":
+        irrelevant.add("hidden_activation")
     return [fact for fact in config_facts if fact.field not in irrelevant]
 
 

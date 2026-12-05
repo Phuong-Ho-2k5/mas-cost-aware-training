@@ -1,0 +1,265 @@
+{
+  "spec": {
+    "schema_version": 3,
+    "dataset": "blobs",
+    "data_dir": "data",
+    "device": "cpu",
+    "seed": 11,
+    "train_samples": 700,
+    "val_samples": 300,
+    "training": {
+      "optimizer": "sgd",
+      "learning_rate": 0.01,
+      "momentum": 0.9,
+      "weight_decay": 0.0,
+      "grad_clip_norm": null,
+      "batch_size": 1,
+      "gradient_accumulation": 1,
+      "beta1": 0.9,
+      "beta2": 0.999,
+      "epsilon": 1e-08,
+      "scheduler": "none",
+      "scheduler_step_size": 100,
+      "scheduler_gamma": 0.1,
+      "scheduler_t_max": 100,
+      "early_stop_patience": null
+    },
+    "policy": {
+      "max_epochs": 20,
+      "max_trials": 3,
+      "budget_seconds": 600.0,
+      "min_gain": 0.005,
+      "epoch_seconds_estimate": 2.0,
+      "worker_overhead_seconds": 10.0,
+      "safety_margin": 0.3,
+      "cooldown_rounds": 2
+    },
+    "observation_interval": 1,
+    "window": 5,
+    "unit_guard_seconds": 0.2,
+    "analysis_mode": "vllm",
+    "model_id": "Qwen/Qwen3.5-0.8B"
+  },
+  "evidence": {
+    "epochs": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "branch_id": "main",
+    "status": "INSUFFICIENT",
+    "recent_events": [
+      {
+        "epoch": 1,
+        "branch_id": "main",
+        "train_loss": 1.4466718624667345,
+        "val_loss": 0.961700593726197,
+        "val_accuracy": 0.6566666666666666,
+        "learning_rate": 0.01,
+        "grad_norm": 2.865109606927833,
+        "momentum": 0.9,
+        "weight_decay": 0.0,
+        "grad_clip_norm": null,
+        "seconds": 1.0149999999999864,
+        "peak_vram_mb": null,
+        "config_hash": "02d3c21b43112db7b7434503aec775f9e3fdb6bb36ea703899474dde93277ffe",
+        "samples_seen": 700,
+        "optimizer_steps": 700
+      },
+      {
+        "epoch": 2,
+        "branch_id": "main",
+        "train_loss": 1.0480206595105517,
+        "val_loss": 0.9123493895317972,
+        "val_accuracy": 0.4766666666666667,
+        "learning_rate": 0.01,
+        "grad_norm": 1.2462992188404924,
+        "momentum": 0.9,
+        "weight_decay": 0.0,
+        "grad_clip_norm": null,
+        "seconds": 1.125,
+        "peak_vram_mb": null,
+        "config_hash": "02d3c21b43112db7b7434503aec775f9e3fdb6bb36ea703899474dde93277ffe",
+        "samples_seen": 1400,
+        "optimizer_steps": 1400
+      },
+      {
+        "epoch": 3,
+        "branch_id": "main",
+        "train_loss": 0.9282969504291176,
+        "val_loss": 0.6815869033263969,
+        "val_accuracy": 0.8133333333333334,
+        "learning_rate": 0.01,
+        "grad_norm": 1.2862446253302342,
+        "momentum": 0.9,
+        "weight_decay": 0.0,
+        "grad_clip_norm": null,
+        "seconds": 0.8279999999999745,
+        "peak_vram_mb": null,
+        "config_hash": "02d3c21b43112db7b7434503aec775f9e3fdb6bb36ea703899474dde93277ffe",
+        "samples_seen": 2100,
+        "optimizer_steps": 2100
+      },
+      {
+        "epoch": 4,
+        "branch_id": "main",
+        "train_loss": 0.9703274033789082,
+        "val_loss": 0.7283164003985118,
+        "val_accuracy": 0.6933333333333334,
+        "learning_rate": 0.01,
+        "grad_norm": 1.3067486520012532,
+        "momentum": 0.9,
+        "weight_decay": 0.0,
+        "grad_clip_norm": null,
+        "seconds": 0.7350000000000136,
+        "peak_vram_mb": null,
+        "config_hash": "02d3c21b43112db7b7434503aec775f9e3fdb6bb36ea703899474dde93277ffe",
+        "samples_seen": 2800,
+        "optimizer_steps": 2800
+      }
+    ],
+    "quality_flags": [
+      "gpu_telemetry_unavailable"
+    ]
+  },
+  "current_config": {
+    "optimizer": "sgd",
+    "learning_rate": 0.01,
+    "momentum": 0.9,
+    "weight_decay": 0.0,
+    "grad_clip_norm": null,
+    "batch_size": 1,
+    "gradient_accumulation": 1,
+    "beta1": 0.9,
+    "beta2": 0.999,
+    "epsilon": 1e-08,
+    "scheduler": "none",
+    "scheduler_step_size": 100,
+    "scheduler_gamma": 0.1,
+    "scheduler_t_max": 100,
+    "early_stop_patience": null
+  },
+  "hypotheses_response": {
+    "hypotheses": [
+      {
+        "hypothesis_id": "1",
+        "rank": 1,
+        "cause": "Grad norm tăng nhanh và gradient clipping không hoạt động, dẫn đến việc gradient bị chặn quá mức khi gradient tăng trưởng nhanh, làm giảm gradient và tăng loss.",
+        "evidence_epochs": [
+          1,
+          2
+        ],
+        "confidence": 0.95,
+        "mechanism": "Gradient clipping không hoạt động",
+        "config_claims": []
+      },
+      {
+        "hypothesis_id": "2",
+        "rank": 2,
+        "cause": "Optimizer không có momentum, khiến gradient không được điều chỉnh theo hướng tăng trưởng, dẫn đến việc gradient bị chặn và loss tăng.",
+        "evidence_epochs": [
+          1,
+          2
+        ],
+        "confidence": 0.9,
+        "mechanism": "Optimizer không có momentum",
+        "config_claims": []
+      },
+      {
+        "hypothesis_id": "3",
+        "rank": 3,
+        "cause": "Batch size nhỏ và gradient accumulation quá thấp, khiến gradient không đủ mạnh để vượt qua các barrier, dẫn đến việc loss tăng nhanh.",
+        "evidence_epochs": [
+          1,
+          2
+        ],
+        "confidence": 0.85,
+        "mechanism": "Batch size nhỏ và gradient accumulation quá thấp",
+        "config_claims": []
+      }
+    ],
+    "reason": "Loss giảm nhanh nhưng validation accuracy giảm nhanh và gradient tăng trưởng chậm, không thể giải thích bằng trend ổn định. Quality flag 'gpu_telemetry_unavail'"
+  },
+  "plan_response": {
+    "proposals": [
+      {
+        "proposal_id": "1",
+        "hypothesis_id": "1",
+        "patch": {
+          "base_config_hash": "02d3c21b43112db7b7434503aec775f9e3fdb6bb36ea703899474dde93277ffe",
+          "changes": {
+            "optimizer": "adam",
+            "learning_rate": 0.001,
+            "weight_decay": 0.001,
+            "grad_clip_norm": 0.001,
+            "beta1": 0.999,
+            "beta2": 0.9999,
+            "epsilon": 1.0,
+            "scheduler": "cosine",
+            "scheduler_t_max": 1000,
+            "early_stop_patience": 100
+          },
+          "reason": "Grad norm tăng nhanh và gradient clipping không hoạt động, làm giảm gradient và tăng loss. Cần tăng grad_clip_norm để ổn",
+          "evidence_epochs": [
+            1,
+            2
+          ]
+        },
+        "expected_effect": "Giảm gradient clipping, tăng gradient và giảm loss"
+      },
+      {
+        "proposal_id": "2",
+        "hypothesis_id": "2",
+        "patch": {
+          "base_config_hash": "02d3c21b43112db7b7434503aec775f9e3fdb6bb36ea703899474dde93277ffe",
+          "changes": {
+            "optimizer": "adam",
+            "learning_rate": 0.001,
+            "weight_decay": 0.001,
+            "grad_clip_norm": 0.001,
+            "beta1": 0.999,
+            "beta2": 0.9999,
+            "epsilon": 1.0,
+            "scheduler": "cosine",
+            "scheduler_t_max": 1000,
+            "early_stop_patience": 100
+          },
+          "reason": "Optimizer không có momentum, gradient không được tích lũy theo hướng tăng trưởng, làm gradient chậm và loss tăng. Cần bổ",
+          "evidence_epochs": [
+            1,
+            2
+          ]
+        },
+        "expected_effect": "Bổ momentum, gradient tích lũy theo hướng tăng trưởng, giảm loss"
+      },
+      {
+        "proposal_id": "3",
+        "hypothesis_id": "3",
+        "patch": {
+          "base_config_hash": "02d3c21b43112db7b7434503aec775f9e3fdb6bb36ea703899474dde93277ffe",
+          "changes": {
+            "optimizer": "adam",
+            "learning_rate": 0.001,
+            "weight_decay": 0.001,
+            "grad_clip_norm": 0.001,
+            "beta1": 0.999,
+            "beta2": 0.9999,
+            "epsilon": 1.0,
+            "scheduler": "cosine",
+            "scheduler_t_max": 1000,
+            "early_stop_patience": 100
+          },
+          "reason": "Batch size nhỏ và gradient accumulation quá nhanh, gradient không thể tích lũy qua các barrier, làm loss tăng nhanh. Cần",
+          "evidence_epochs": [
+            1,
+            2
+          ]
+        },
+        "expected_effect": "Bổ gradient accumulation, tăng khả năng tích lũy gradient qua barrier, giảm loss"
+      }
+    ],
+    "verification_epochs": 1,
+    "reason": ":160,"
+  }
+}

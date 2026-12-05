@@ -125,7 +125,9 @@ def _changes(patch, current, rejected=None):
     fields = {
         name: _cap_numeric(
             spec,
-            max(cap, current[name] * 2) if isinstance(current.get(name), (int, float)) else cap,
+            cap if name == "learning_rate" else (
+                max(cap, current[name] * 2) if isinstance(current.get(name), (int, float)) else cap
+            ),
         ) if (cap := _NUMERIC_CAPS.get(name)) is not None else spec
         for name, spec in patch["properties"].items()
     }
