@@ -1,0 +1,34 @@
+============================================================
+[2026-12-06 08:11:58] Starting MAS 10-case benchmark (per-case sync)
+  ROOT           : /kaggle/working/mas-cost-aware-training
+  MODEL_ID       : Qwen/Qwen3.5-4B
+  MODE           : both
+  DEVICE         : auto
+  GPU_MEM_UTIL   : 0.85
+  OUT_DIR        : /kaggle/working/results/autotrainer_10_qwen4b
+  GH_REPO        : Phuong-Ho-2k5/mas-cost-aware-training (branch: khoa-results, tag: autotrainer_10_qwen4b)
+  GH_TOKEN set?  : yes
+  AUTO_SHUTDOWN  : 0
+============================================================
+[0/5] Verifying GitHub token access to Phuong-Ho-2k5/mas-cost-aware-training...
+GitHub authentication OK.
+[1/5] Checking/installing Python dependencies...
+[2/5] Writing .env for local Colab vLLM...
+[3/5] Checking vLLM server on http://127.0.0.1:8000/v1/models...
+vLLM is READY and serving Qwen/Qwen3.5-4B.
+[4/5] Converting 10 selected AUTOTRAINER cases...
+Converted 10/10 cases -> /kaggle/working/mas-cost-aware-training/autotrainer_selected_10/converted/suite_manifest.json
+[5/5] Running 10 cases one-by-one with GitHub sync after every case...
+
+>>> [2026-12-06 08:12:07] Running cumulative batch 1..1 / 10 <<<
+[1/1] 001_Blob_explode_86c9fb50f69b (Blob/explode, dev=cuda)
+  AT repo:  origin=0.4967 -> repaired=0.8433 (delta=+0.3467)
+  PT base:  best_acc=  -    status=NUMERICAL_ERROR ep=0 time=1.971s
+  MAS:      best_acc=0.8633 (vs_origin=+0.3667, vs_AT=+0.0200) status=BUDGET_EXHAUSTED ep=228 rounds=58 worker=885.869s llm=3290.706s
+
+=== COMPARISON SUMMARY (AUTOTRAINER vs MAS) ===
+Case                                 | Issue        | AT_Orig | AT_Fix  | MAS     | MAS-Orig | MAS-AT   | MAS_Status
+--------------------------------------------------------------------------------------------------------------------
+001_Blob_explode_86c9fb50f69b        | explode      |  0.4967 |  0.8433 |  0.8633 |  +0.3667 |  +0.0200 | BUDGET_EXHAUSTED
+
+Done 1 cases -> /kaggle/working/results/autotrainer_10_qwen4b/benchmark_progress.json

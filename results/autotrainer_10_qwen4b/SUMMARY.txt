@@ -1,0 +1,6 @@
+=== COMPARISON SUMMARY (AUTOTRAINER vs MAS) ===
+Case                                 | Issue        | AT_Orig | AT_Fix  | MAS     | MAS-Orig | MAS-AT   | MAS_Status
+--------------------------------------------------------------------------------------------------------------------
+001_Blob_explode_86c9fb50f69b        | explode      |  0.4967 |  0.8433 |  0.8633 |  +0.3667 |  +0.0200 | BUDGET_EXHAUSTED
+
+Done 1 cases -> /kaggle/working/results/autotrainer_10_qwen4b/benchmark_progress.json
