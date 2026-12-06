@@ -1,6 +1,6 @@
 {
   "mode": "both",
-  "count": 2,
+  "count": 3,
   "rows": [
     {
       "slug": "001_Blob_explode_86c9fb50f69b",
@@ -68,6 +68,40 @@
         "llm_seconds": 631.186,
         "wall_seconds": 1471.756,
         "best_checkpoint": "/kaggle/working/results/autotrainer_10_qwen4b/002_CIFAR-10_explode_24f4eebff53e/mas/rounds/round-001/trial-3/epoch-0002.pt"
+      }
+    },
+    {
+      "slug": "003_Circle_vanish_eab4125ad239",
+      "case_id": "Circle/repaired/model_5ab0aeda-7383-4405-bd53-eab4125ad239",
+      "dataset": "Circle",
+      "primary_issue": "vanish",
+      "origin_best_acc": 0.503333330154419,
+      "autotrainer_test_acc": 0.846666693687439,
+      "device": "cuda",
+      "max_epochs": 300,
+      "baseline": {
+        "mode": "baseline",
+        "status": "COMPLETE",
+        "epochs_completed": 300,
+        "best_accuracy": 0.5033333333333333,
+        "final_accuracy": 0.5033333333333333,
+        "best_val_loss": 0.6931291325887045,
+        "final_val_loss": 0.6931320103009542,
+        "seconds": 16.553,
+        "error": null,
+        "best_checkpoint": "/kaggle/working/results/autotrainer_10_qwen4b/003_Circle_vanish_eab4125ad239/baseline/epoch-0148.pt"
+      },
+      "mas": {
+        "mode": "mas",
+        "status": "BUDGET_EXHAUSTED",
+        "reason": "Insufficient budget for another complete epoch",
+        "epochs_completed": 232,
+        "rounds": 59,
+        "best_accuracy": 0.8733333333333333,
+        "worker_seconds": 885.546,
+        "llm_seconds": 3329.277,
+        "wall_seconds": 4216.804,
+        "best_checkpoint": "/kaggle/working/results/autotrainer_10_qwen4b/003_Circle_vanish_eab4125ad239/mas/segments/main-after-0060/epoch-0061.pt"
       }
     }
   ]

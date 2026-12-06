@@ -1,0 +1,12 @@
+{
+  "mode": "baseline",
+  "status": "COMPLETE",
+  "epochs_completed": 300,
+  "best_accuracy": 0.5033333333333333,
+  "final_accuracy": 0.5033333333333333,
+  "best_val_loss": 0.6931291325887045,
+  "final_val_loss": 0.6931320103009542,
+  "seconds": 16.553,
+  "error": null,
+  "best_checkpoint": "/kaggle/working/results/autotrainer_10_qwen4b/003_Circle_vanish_eab4125ad239/baseline/epoch-0148.pt"
+}
