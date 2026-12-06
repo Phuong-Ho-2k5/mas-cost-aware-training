@@ -226,3 +226,52 @@ Case                                 | Issue        | AT_Orig | AT_Fix  | MAS   
 007_Blob_unstable_27244f57a791       | unstable     |  0.8600 |  0.8267 |  0.8167 |  -0.0433 |  -0.0100 | COMPLETED
 
 Done 7 cases -> /kaggle/working/results/autotrainer_10_qwen4b/benchmark_progress.json
+[push] Synced case 7/10 (exit=0) -> github.com/Phuong-Ho-2k5/mas-cost-aware-training (khoa-results: results/autotrainer_10_qwen4b/)
+
+>>> [2026-12-06 15:06:55] Running cumulative batch 1..8 / 10 <<<
+[1/8] 001_Blob_explode_86c9fb50f69b (Blob/explode, dev=cuda)
+  AT repo:  origin=0.4967 -> repaired=0.8433 (delta=+0.3467)
+  PT base:  best_acc=  -    status=NUMERICAL_ERROR ep=0 time=1.971s
+  MAS:      best_acc=0.8633 (vs_origin=+0.3667, vs_AT=+0.0200) status=BUDGET_EXHAUSTED ep=228 rounds=58 worker=885.869s llm=3290.706s
+[2/8] 002_CIFAR-10_explode_24f4eebff53e (CIFAR-10/explode, dev=cuda)
+  AT repo:  origin=0.1000 -> repaired=  -    (delta=   -   )
+  PT base:  best_acc=  -    status=NUMERICAL_ERROR ep=0 time=3.483s
+  MAS:      best_acc=0.1881 (vs_origin=+0.0881, vs_AT=   -   ) status=BUDGET_EXHAUSTED ep=25 rounds=9 worker=838.15s llm=631.186s
+[3/8] 003_Circle_vanish_eab4125ad239 (Circle/vanish, dev=cuda)
+  AT repo:  origin=0.5033 -> repaired=0.8467 (delta=+0.3433)
+  PT base:  best_acc=0.5033 status=COMPLETE ep=300 time=16.553s
+  MAS:      best_acc=0.8733 (vs_origin=+0.3700, vs_AT=+0.0267) status=BUDGET_EXHAUSTED ep=232 rounds=59 worker=885.546s llm=3329.277s
+[4/8] 004_MNIST_vanish_de9cba3530ce (MNIST/vanish, dev=cuda)
+  AT repo:  origin=0.1135 -> repaired=0.9892 (delta=+0.8757)
+  PT base:  best_acc=0.9848 status=COMPLETE ep=70 time=619.857s
+  MAS:      best_acc=0.9844 (vs_origin=+0.8709, vs_AT=-0.0048) status=BUDGET_EXHAUSTED ep=67 rounds=30 worker=853.494s llm=1149.191s
+[5/8] 005_Circle_not_converge_863f97ee5552 (Circle/not_converge, dev=cuda)
+  AT repo:  origin=0.5633 -> repaired=0.8733 (delta=+0.3100)
+  PT base:  best_acc=0.5567 status=COMPLETE ep=200 time=11.183s
+  MAS:      best_acc=0.8767 (vs_origin=+0.3133, vs_AT=+0.0033) status=COMPLETED ep=200 rounds=68 worker=691.937s llm=3720.627s
+[6/8] 006_CIFAR-10_not_converge_06ba28bc33d2 (CIFAR-10/not_converge, dev=cuda)
+  AT repo:  origin=0.1216 -> repaired=0.6956 (delta=+0.5740)
+  PT base:  best_acc=0.1053 status=BUDGET_EXHAUSTED ep=54 time=899.177s
+  MAS:      best_acc=0.6619 (vs_origin=+0.5403, vs_AT=-0.0337) status=BUDGET_EXHAUSTED ep=39 rounds=17 worker=843.339s llm=787.003s
+[7/8] 007_Blob_unstable_27244f57a791 (Blob/unstable, dev=cuda)
+  AT repo:  origin=0.8600 -> repaired=0.8267 (delta=-0.0333)
+  PT base:  best_acc=0.8533 status=COMPLETE ep=200 time=19.051s
+  MAS:      best_acc=0.8167 (vs_origin=-0.0433, vs_AT=-0.0100) status=COMPLETED ep=200 rounds=58 worker=764.2s llm=3319.353s
+[8/8] 008_CIFAR-10_unstable_c73831df2399 (CIFAR-10/unstable, dev=cuda)
+  AT repo:  origin=0.6107 -> repaired=0.6869 (delta=+0.0762)
+  PT base:  best_acc=0.6731 status=COMPLETE ep=50 time=864.581s
+  MAS:      best_acc=0.6980 (vs_origin=+0.0873, vs_AT=+0.0111) status=BUDGET_EXHAUSTED ep=39 rounds=18 worker=861.314s llm=1000.13s
+
+=== COMPARISON SUMMARY (AUTOTRAINER vs MAS) ===
+Case                                 | Issue        | AT_Orig | AT_Fix  | MAS     | MAS-Orig | MAS-AT   | MAS_Status
+--------------------------------------------------------------------------------------------------------------------
+001_Blob_explode_86c9fb50f69b        | explode      |  0.4967 |  0.8433 |  0.8633 |  +0.3667 |  +0.0200 | BUDGET_EXHAUSTED
+002_CIFAR-10_explode_24f4eebff53e    | explode      |  0.1000 |       - |  0.1881 |  +0.0881 |        - | BUDGET_EXHAUSTED
+003_Circle_vanish_eab4125ad239       | vanish       |  0.5033 |  0.8467 |  0.8733 |  +0.3700 |  +0.0267 | BUDGET_EXHAUSTED
+004_MNIST_vanish_de9cba3530ce        | vanish       |  0.1135 |  0.9892 |  0.9844 |  +0.8709 |  -0.0048 | BUDGET_EXHAUSTED
+005_Circle_not_converge_863f97ee5552 | not_converge |  0.5633 |  0.8733 |  0.8767 |  +0.3133 |  +0.0033 | COMPLETED
+006_CIFAR-10_not_converge_06ba28bc33d2 | not_converge |  0.1216 |  0.6956 |  0.6619 |  +0.5403 |  -0.0337 | BUDGET_EXHAUSTED
+007_Blob_unstable_27244f57a791       | unstable     |  0.8600 |  0.8267 |  0.8167 |  -0.0433 |  -0.0100 | COMPLETED
+008_CIFAR-10_unstable_c73831df2399   | unstable     |  0.6107 |  0.6869 |  0.6980 |  +0.0873 |  +0.0111 | BUDGET_EXHAUSTED
+
+Done 8 cases -> /kaggle/working/results/autotrainer_10_qwen4b/benchmark_progress.json
