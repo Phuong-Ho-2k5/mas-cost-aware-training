@@ -1,0 +1,12 @@
+{
+  "mode": "mas",
+  "status": "BUDGET_EXHAUSTED",
+  "reason": "Insufficient budget for another complete epoch",
+  "epochs_completed": 39,
+  "rounds": 17,
+  "best_accuracy": 0.6619,
+  "worker_seconds": 843.339,
+  "llm_seconds": 787.003,
+  "wall_seconds": 1632.501,
+  "best_checkpoint": "/kaggle/working/results/autotrainer_10_qwen4b/006_CIFAR-10_not_converge_06ba28bc33d2/mas/segments/main-after-0027/epoch-0029.pt"
+}
