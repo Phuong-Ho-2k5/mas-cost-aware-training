@@ -1,16 +1,15 @@
-[1/6] 001_Blob_explode_86c9fb50f69b (Blob/explode, dev=cuda)
+[1/7] 001_Blob_explode_86c9fb50f69b (Blob/explode, dev=cuda)
   AT repo:  origin=0.4967 -> repaired=0.8433 (delta=+0.3467)
   PT base:  best_acc=  -    status=NUMERICAL_ERROR ep=0 time=2.116s
   MAS:      best_acc=0.8567 (vs_origin=+0.3600, vs_AT=+0.0133) status=BUDGET_EXHAUSTED ep=286 rounds=59 worker=885.775s llm=2505.462s
-[2/6] 002_CIFAR-10_explode_24f4eebff53e (CIFAR-10/explode, dev=cuda)
+[2/7] 002_CIFAR-10_explode_24f4eebff53e (CIFAR-10/explode, dev=cuda)
   AT repo:  origin=0.1000 -> repaired=  -    (delta=   -   )
   PT base:  best_acc=  -    status=NUMERICAL_ERROR ep=0 time=3.479s
   MAS:      best_acc=0.1881 (vs_origin=+0.0881, vs_AT=   -   ) status=BUDGET_EXHAUSTED ep=29 rounds=7 worker=847.732s llm=461.008s
-[3/6] 003_Circle_vanish_eab4125ad239 (Circle/vanish, dev=cuda)
+[3/7] 003_Circle_vanish_eab4125ad239 (Circle/vanish, dev=cuda)
   AT repo:  origin=0.5033 -> repaired=0.8467 (delta=+0.3433)
   PT base:  best_acc=0.5033 status=COMPLETE ep=300 time=16.802s
   MAS:      best_acc=0.8000 (vs_origin=+0.2967, vs_AT=-0.0467) status=BUDGET_EXHAUSTED ep=293 rounds=48 worker=885.161s llm=1944.179s
-[4/6] 004_MNIST_vanish_de9cba3530ce (MNIST/vanish, dev=cuda)
 --
 === COMPARISON SUMMARY (AUTOTRAINER vs MAS) ===
 Case                                 | Issue        | AT_Orig | AT_Fix  | MAS     | MAS-Orig | MAS-AT   | MAS_Status
@@ -21,5 +20,6 @@ Case                                 | Issue        | AT_Orig | AT_Fix  | MAS   
 004_MNIST_vanish_de9cba3530ce        | vanish       |  0.1135 |  0.9892 |  0.9844 |  +0.8709 |  -0.0048 | BUDGET_EXHAUSTED
 005_Circle_not_converge_863f97ee5552 | not_converge |  0.5633 |  0.8733 |  0.5567 |  -0.0067 |  -0.3167 | COMPLETED
 006_CIFAR-10_not_converge_06ba28bc33d2 | not_converge |  0.1216 |  0.6956 |  0.6692 |  +0.5476 |  -0.0264 | BUDGET_EXHAUSTED
+007_Blob_unstable_27244f57a791       | unstable     |  0.8600 |  0.8267 |  0.8500 |  -0.0100 |  +0.0233 | COMPLETED
 
-Done 6 cases -> /kaggle/working/results/autotrainer_10_qwen4b/benchmark_progress.json
+Done 7 cases -> /kaggle/working/results/autotrainer_10_qwen4b/benchmark_progress.json
