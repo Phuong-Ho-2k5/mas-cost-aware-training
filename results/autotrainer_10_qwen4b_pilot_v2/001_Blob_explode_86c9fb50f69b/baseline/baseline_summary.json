@@ -1,0 +1,12 @@
+{
+  "mode": "baseline",
+  "status": "NUMERICAL_ERROR",
+  "epochs_completed": 0,
+  "best_accuracy": null,
+  "final_accuracy": null,
+  "best_val_loss": null,
+  "final_val_loss": null,
+  "seconds": 2.116,
+  "error": null,
+  "best_checkpoint": null
+}

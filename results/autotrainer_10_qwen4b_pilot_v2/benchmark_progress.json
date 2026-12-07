@@ -1,0 +1,40 @@
+{
+  "mode": "both",
+  "count": 1,
+  "rows": [
+    {
+      "slug": "001_Blob_explode_86c9fb50f69b",
+      "case_id": "Blob/repaired/model_0448d813-64d3-4c4e-bee3-86c9fb50f69b",
+      "dataset": "Blob",
+      "primary_issue": "explode",
+      "origin_best_acc": 0.49666666984558105,
+      "autotrainer_test_acc": 0.8433333039283752,
+      "device": "cuda",
+      "max_epochs": 320,
+      "baseline": {
+        "mode": "baseline",
+        "status": "NUMERICAL_ERROR",
+        "epochs_completed": 0,
+        "best_accuracy": null,
+        "final_accuracy": null,
+        "best_val_loss": null,
+        "final_val_loss": null,
+        "seconds": 2.116,
+        "error": null,
+        "best_checkpoint": null
+      },
+      "mas": {
+        "mode": "mas",
+        "status": "BUDGET_EXHAUSTED",
+        "reason": "Insufficient budget for another complete epoch",
+        "epochs_completed": 286,
+        "rounds": 59,
+        "best_accuracy": 0.8566666666666667,
+        "worker_seconds": 885.775,
+        "llm_seconds": 2505.462,
+        "wall_seconds": 3392.914,
+        "best_checkpoint": "/kaggle/working/results/autotrainer_10_qwen4b/001_Blob_explode_86c9fb50f69b/mas/segments/main-after-0175/epoch-0176.pt"
+      }
+    }
+  ]
+}
