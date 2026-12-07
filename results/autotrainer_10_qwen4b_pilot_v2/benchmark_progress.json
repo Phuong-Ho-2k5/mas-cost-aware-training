@@ -1,6 +1,6 @@
 {
   "mode": "both",
-  "count": 9,
+  "count": 10,
   "rows": [
     {
       "slug": "001_Blob_explode_86c9fb50f69b",
@@ -306,6 +306,40 @@
         "llm_seconds": 1508.731,
         "wall_seconds": 2131.296,
         "best_checkpoint": "/kaggle/working/results/autotrainer_10_qwen4b/009_Circle_healthy_297b1bb9367e/mas/segments/main-after-0184/epoch-0186.pt"
+      }
+    },
+    {
+      "slug": "010_MNIST_healthy_256998b82423",
+      "case_id": "MNIST/normal/double_random_5a39e6cc-b1d3-44a9-9dc8-256998b82423",
+      "dataset": "MNIST",
+      "primary_issue": "healthy",
+      "origin_best_acc": null,
+      "autotrainer_test_acc": null,
+      "device": "cuda",
+      "max_epochs": 90,
+      "baseline": {
+        "mode": "baseline",
+        "status": "COMPLETE",
+        "epochs_completed": 90,
+        "best_accuracy": 0.9888,
+        "final_accuracy": 0.9886,
+        "best_val_loss": 0.06782486526966094,
+        "final_val_loss": 0.12120134665993973,
+        "seconds": 825.179,
+        "error": null,
+        "best_checkpoint": "/kaggle/working/results/autotrainer_10_qwen4b/010_MNIST_healthy_256998b82423/baseline/epoch-0069.pt"
+      },
+      "mas": {
+        "mode": "mas",
+        "status": "BUDGET_EXHAUSTED",
+        "reason": "Insufficient budget for another complete epoch",
+        "epochs_completed": 63,
+        "rounds": 19,
+        "best_accuracy": 0.9847,
+        "worker_seconds": 855.67,
+        "llm_seconds": 1188.411,
+        "wall_seconds": 2044.755,
+        "best_checkpoint": "/kaggle/working/results/autotrainer_10_qwen4b/010_MNIST_healthy_256998b82423/mas/segments/main-after-0015/epoch-0016.pt"
       }
     }
   ]

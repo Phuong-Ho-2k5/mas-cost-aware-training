@@ -1,13 +1,12 @@
-[1/9] 001_Blob_explode_86c9fb50f69b (Blob/explode, dev=cuda)
+[1/10] 001_Blob_explode_86c9fb50f69b (Blob/explode, dev=cuda)
   AT repo:  origin=0.4967 -> repaired=0.8433 (delta=+0.3467)
   PT base:  best_acc=  -    status=NUMERICAL_ERROR ep=0 time=2.116s
   MAS:      best_acc=0.8567 (vs_origin=+0.3600, vs_AT=+0.0133) status=BUDGET_EXHAUSTED ep=286 rounds=59 worker=885.775s llm=2505.462s
-[2/9] 002_CIFAR-10_explode_24f4eebff53e (CIFAR-10/explode, dev=cuda)
+[2/10] 002_CIFAR-10_explode_24f4eebff53e (CIFAR-10/explode, dev=cuda)
   AT repo:  origin=0.1000 -> repaired=  -    (delta=   -   )
   PT base:  best_acc=  -    status=NUMERICAL_ERROR ep=0 time=3.479s
   MAS:      best_acc=0.1881 (vs_origin=+0.0881, vs_AT=   -   ) status=BUDGET_EXHAUSTED ep=29 rounds=7 worker=847.732s llm=461.008s
-[3/9] 003_Circle_vanish_eab4125ad239 (Circle/vanish, dev=cuda)
-  AT repo:  origin=0.5033 -> repaired=0.8467 (delta=+0.3433)
+[3/10] 003_Circle_vanish_eab4125ad239 (Circle/vanish, dev=cuda)
 --
 === COMPARISON SUMMARY (AUTOTRAINER vs MAS) ===
 Case                                 | Issue        | AT_Orig | AT_Fix  | MAS     | MAS-Orig | MAS-AT   | MAS_Status
@@ -21,5 +20,6 @@ Case                                 | Issue        | AT_Orig | AT_Fix  | MAS   
 007_Blob_unstable_27244f57a791       | unstable     |  0.8600 |  0.8267 |  0.8500 |  -0.0100 |  +0.0233 | COMPLETED
 008_CIFAR-10_unstable_c73831df2399   | unstable     |  0.6107 |  0.6869 |  0.6924 |  +0.0817 |  +0.0055 | BUDGET_EXHAUSTED
 009_Circle_healthy_297b1bb9367e      | healthy      |       - |       - |  0.8700 |        - |        - | COMPLETED
+010_MNIST_healthy_256998b82423       | healthy      |       - |       - |  0.9847 |        - |        - | BUDGET_EXHAUSTED
 
-Done 9 cases -> /kaggle/working/results/autotrainer_10_qwen4b/benchmark_progress.json
+Done 10 cases -> /kaggle/working/results/autotrainer_10_qwen4b/benchmark_progress.json

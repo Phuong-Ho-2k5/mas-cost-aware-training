@@ -1,0 +1,12 @@
+{
+  "mode": "baseline",
+  "status": "COMPLETE",
+  "epochs_completed": 90,
+  "best_accuracy": 0.9888,
+  "final_accuracy": 0.9886,
+  "best_val_loss": 0.06782486526966094,
+  "final_val_loss": 0.12120134665993973,
+  "seconds": 825.179,
+  "error": null,
+  "best_checkpoint": "/kaggle/working/results/autotrainer_10_qwen4b/010_MNIST_healthy_256998b82423/baseline/epoch-0069.pt"
+}
