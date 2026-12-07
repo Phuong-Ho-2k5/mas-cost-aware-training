@@ -55,3 +55,27 @@ Case                                 | Issue        | AT_Orig | AT_Fix  | MAS   
 002_CIFAR-10_explode_24f4eebff53e    | explode      |  0.1000 |       - |  0.1881 |  +0.0881 |        - | BUDGET_EXHAUSTED
 
 Done 2 cases -> /kaggle/working/results/autotrainer_10_qwen4b/benchmark_progress.json
+[push] Synced case 2/10 (exit=0) -> github.com/Phuong-Ho-2k5/mas-cost-aware-training (khoa-results: results/autotrainer_10_qwen4b_pilot_v2/)
+
+>>> [2026-12-07 16:21:28] Running cumulative batch 1..3 / 10 <<<
+[1/3] 001_Blob_explode_86c9fb50f69b (Blob/explode, dev=cuda)
+  AT repo:  origin=0.4967 -> repaired=0.8433 (delta=+0.3467)
+  PT base:  best_acc=  -    status=NUMERICAL_ERROR ep=0 time=2.116s
+  MAS:      best_acc=0.8567 (vs_origin=+0.3600, vs_AT=+0.0133) status=BUDGET_EXHAUSTED ep=286 rounds=59 worker=885.775s llm=2505.462s
+[2/3] 002_CIFAR-10_explode_24f4eebff53e (CIFAR-10/explode, dev=cuda)
+  AT repo:  origin=0.1000 -> repaired=  -    (delta=   -   )
+  PT base:  best_acc=  -    status=NUMERICAL_ERROR ep=0 time=3.479s
+  MAS:      best_acc=0.1881 (vs_origin=+0.0881, vs_AT=   -   ) status=BUDGET_EXHAUSTED ep=29 rounds=7 worker=847.732s llm=461.008s
+[3/3] 003_Circle_vanish_eab4125ad239 (Circle/vanish, dev=cuda)
+  AT repo:  origin=0.5033 -> repaired=0.8467 (delta=+0.3433)
+  PT base:  best_acc=0.5033 status=COMPLETE ep=300 time=16.802s
+  MAS:      best_acc=0.8000 (vs_origin=+0.2967, vs_AT=-0.0467) status=BUDGET_EXHAUSTED ep=293 rounds=48 worker=885.161s llm=1944.179s
+
+=== COMPARISON SUMMARY (AUTOTRAINER vs MAS) ===
+Case                                 | Issue        | AT_Orig | AT_Fix  | MAS     | MAS-Orig | MAS-AT   | MAS_Status
+--------------------------------------------------------------------------------------------------------------------
+001_Blob_explode_86c9fb50f69b        | explode      |  0.4967 |  0.8433 |  0.8567 |  +0.3600 |  +0.0133 | BUDGET_EXHAUSTED
+002_CIFAR-10_explode_24f4eebff53e    | explode      |  0.1000 |       - |  0.1881 |  +0.0881 |        - | BUDGET_EXHAUSTED
+003_Circle_vanish_eab4125ad239       | vanish       |  0.5033 |  0.8467 |  0.8000 |  +0.2967 |  -0.0467 | BUDGET_EXHAUSTED
+
+Done 3 cases -> /kaggle/working/results/autotrainer_10_qwen4b/benchmark_progress.json
