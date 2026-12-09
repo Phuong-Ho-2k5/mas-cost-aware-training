@@ -4,3 +4,22 @@ Case                                 | Issue        | AT_Orig | AT_Fix  | MAS   
 002_CIFAR-10_explode_24f4eebff53e    | explode      |  0.1000 |       - |  0.1881 |  +0.0881 |        - | BUDGET_EXHAUSTED
 
 Done 1 cases -> /kaggle/working/results/autotrainer_10_qwen4b_pilot_v3/benchmark_progress.json
+[push] Synced case idx=1 (1/5, exit=0) -> github.com/Phuong-Ho-2k5/mas-cost-aware-training (khoa-results: results/autotrainer_10_qwen4b_pilot_v3/)
+
+>>> [2026-12-09 15:30:32] Running step 2/5 (indices=1,2) <<<
+[1/2] 002_CIFAR-10_explode_24f4eebff53e (CIFAR-10/explode, dev=cuda)
+  AT repo:  origin=0.1000 -> repaired=  -    (delta=   -   )
+  PT base:  best_acc=  -    status=NUMERICAL_ERROR ep=0 time=2.946s
+  MAS:      best_acc=0.1881 (vs_origin=+0.0881, vs_AT=   -   ) status=BUDGET_EXHAUSTED ep=33 rounds=8 worker=839.388s llm=436.089s
+[2/2] 003_Circle_vanish_eab4125ad239 (Circle/vanish, dev=cuda)
+  AT repo:  origin=0.5033 -> repaired=0.8467 (delta=+0.3433)
+  PT base:  best_acc=0.5033 status=COMPLETE ep=300 time=15.329s
+  MAS:      best_acc=0.5033 (vs_origin=+0.0000, vs_AT=-0.3433) status=COMPLETED ep=300 rounds=11 worker=418.354s llm=503.923s
+
+=== COMPARISON SUMMARY (AUTOTRAINER vs MAS) ===
+Case                                 | Issue        | AT_Orig | AT_Fix  | MAS     | MAS-Orig | MAS-AT   | MAS_Status
+--------------------------------------------------------------------------------------------------------------------
+002_CIFAR-10_explode_24f4eebff53e    | explode      |  0.1000 |       - |  0.1881 |  +0.0881 |        - | BUDGET_EXHAUSTED
+003_Circle_vanish_eab4125ad239       | vanish       |  0.5033 |  0.8467 |  0.5033 |  +0.0000 |  -0.3433 | COMPLETED
+
+Done 2 cases -> /kaggle/working/results/autotrainer_10_qwen4b_pilot_v3/benchmark_progress.json
