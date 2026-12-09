@@ -1,0 +1,12 @@
+{
+  "mode": "baseline",
+  "status": "COMPLETE",
+  "epochs_completed": 200,
+  "best_accuracy": 0.5566666666666666,
+  "final_accuracy": 0.5433333333333333,
+  "best_val_loss": 0.6877519067128499,
+  "final_val_loss": 0.6877519067128499,
+  "seconds": 10.907,
+  "error": null,
+  "best_checkpoint": "/kaggle/working/results/autotrainer_10_qwen4b_pilot_v3/005_Circle_not_converge_863f97ee5552/baseline/epoch-0154.pt"
+}
