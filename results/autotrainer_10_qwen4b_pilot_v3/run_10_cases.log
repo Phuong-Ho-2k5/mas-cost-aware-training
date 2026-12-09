@@ -111,3 +111,41 @@ Case                                 | Issue        | AT_Orig | AT_Fix  | MAS   
 009_Circle_healthy_297b1bb9367e      | healthy      |       - |       - |  0.8700 |        - |        - | COMPLETED
 
 Done 4 cases -> /kaggle/working/results/autotrainer_10_qwen4b_pilot_v3/benchmark_progress.json
+[push] Synced case idx=8 (4/5, exit=0) -> github.com/Phuong-Ho-2k5/mas-cost-aware-training (khoa-results: results/autotrainer_10_qwen4b_pilot_v3/)
+
+>>> [2026-12-09 16:08:24] Running step 5/5 (indices=1,2,4,8,9) <<<
+[1/5] 002_CIFAR-10_explode_24f4eebff53e (CIFAR-10/explode, dev=cuda)
+  AT repo:  origin=0.1000 -> repaired=  -    (delta=   -   )
+  PT base:  best_acc=  -    status=NUMERICAL_ERROR ep=0 time=2.946s
+  MAS:      best_acc=0.1881 (vs_origin=+0.0881, vs_AT=   -   ) status=BUDGET_EXHAUSTED ep=33 rounds=8 worker=839.388s llm=436.089s
+[2/5] 003_Circle_vanish_eab4125ad239 (Circle/vanish, dev=cuda)
+  AT repo:  origin=0.5033 -> repaired=0.8467 (delta=+0.3433)
+  PT base:  best_acc=0.5033 status=COMPLETE ep=300 time=15.329s
+  MAS:      best_acc=0.5033 (vs_origin=+0.0000, vs_AT=-0.3433) status=COMPLETED ep=300 rounds=11 worker=418.354s llm=503.923s
+[3/5] 005_Circle_not_converge_863f97ee5552 (Circle/not_converge, dev=cuda)
+  AT repo:  origin=0.5633 -> repaired=0.8733 (delta=+0.3100)
+  PT base:  best_acc=0.5567 status=COMPLETE ep=200 time=10.907s
+  MAS:      best_acc=0.5567 (vs_origin=-0.0067, vs_AT=-0.3167) status=COMPLETED ep=200 rounds=13 worker=273.739s llm=328.028s
+[4/5] 009_Circle_healthy_297b1bb9367e (Circle/healthy, dev=cuda)
+  AT repo:  origin=  -    -> repaired=  -    (delta=   -   )
+  PT base:  best_acc=0.8700 status=COMPLETE ep=200 time=16.106s
+  MAS:      best_acc=0.8700 (vs_origin=   -   , vs_AT=   -   ) status=COMPLETED ep=200 rounds=16 worker=283.458s llm=374.595s
+[5/5] 010_MNIST_healthy_256998b82423 (MNIST/healthy, dev=cuda)
+  AT repo:  origin=  -    -> repaired=  -    (delta=   -   )
+  0%|          | 0.00/9.91M [00:00<?, ?B/s]  4%|▍         | 393k/9.91M [00:00<00:02, 3.85MB/s] 66%|██████▌   | 6.55M/9.91M [00:00<00:00, 36.7MB/s]100%|██████████| 9.91M/9.91M [00:00<00:00, 45.2MB/s]
+  0%|          | 0.00/28.9k [00:00<?, ?B/s]100%|██████████| 28.9k/28.9k [00:00<00:00, 1.05MB/s]
+  0%|          | 0.00/1.65M [00:00<?, ?B/s] 22%|██▏       | 360k/1.65M [00:00<00:00, 3.20MB/s]100%|██████████| 1.65M/1.65M [00:00<00:00, 9.69MB/s]
+  0%|          | 0.00/4.54k [00:00<?, ?B/s]100%|██████████| 4.54k/4.54k [00:00<00:00, 14.2MB/s]
+  PT base:  best_acc=0.9888 status=COMPLETE ep=90 time=711.058s
+  MAS:      best_acc=0.9888 (vs_origin=   -   , vs_AT=   -   ) status=BUDGET_EXHAUSTED ep=79 rounds=20 worker=842.796s llm=940.756s
+
+=== COMPARISON SUMMARY (AUTOTRAINER vs MAS) ===
+Case                                 | Issue        | AT_Orig | AT_Fix  | MAS     | MAS-Orig | MAS-AT   | MAS_Status
+--------------------------------------------------------------------------------------------------------------------
+002_CIFAR-10_explode_24f4eebff53e    | explode      |  0.1000 |       - |  0.1881 |  +0.0881 |        - | BUDGET_EXHAUSTED
+003_Circle_vanish_eab4125ad239       | vanish       |  0.5033 |  0.8467 |  0.5033 |  +0.0000 |  -0.3433 | COMPLETED
+005_Circle_not_converge_863f97ee5552 | not_converge |  0.5633 |  0.8733 |  0.5567 |  -0.0067 |  -0.3167 | COMPLETED
+009_Circle_healthy_297b1bb9367e      | healthy      |       - |       - |  0.8700 |        - |        - | COMPLETED
+010_MNIST_healthy_256998b82423       | healthy      |       - |       - |  0.9888 |        - |        - | BUDGET_EXHAUSTED
+
+Done 5 cases -> /kaggle/working/results/autotrainer_10_qwen4b_pilot_v3/benchmark_progress.json
