@@ -1,15 +1,14 @@
-[1/7] 001_Blob_explode_86c9fb50f69b (Blob/explode, dev=cuda)
+[1/8] 001_Blob_explode_86c9fb50f69b (Blob/explode, dev=cuda)
   AT repo:  origin=0.4967 -> repaired=0.8433 (delta=+0.3467)
   PT base:  best_acc=  -    status=NUMERICAL_ERROR ep=0 time=1.976s
   MAS:      best_acc=0.8600 (vs_origin=+0.3633, vs_AT=+0.0167) status=COMPLETED ep=320 rounds=23 worker=417.332s llm=842.663s
-[2/7] 002_CIFAR-10_explode_24f4eebff53e (CIFAR-10/explode, dev=cuda)
+[2/8] 002_CIFAR-10_explode_24f4eebff53e (CIFAR-10/explode, dev=cuda)
   AT repo:  origin=0.1000 -> repaired=  -    (delta=   -   )
   PT base:  best_acc=  -    status=NUMERICAL_ERROR ep=0 time=3.226s
   MAS:      best_acc=0.7066 (vs_origin=+0.6066, vs_AT=   -   ) status=BUDGET_EXHAUSTED ep=34 rounds=9 worker=859.333s llm=487.342s
-[3/7] 003_Circle_vanish_eab4125ad239 (Circle/vanish, dev=cuda)
+[3/8] 003_Circle_vanish_eab4125ad239 (Circle/vanish, dev=cuda)
   AT repo:  origin=0.5033 -> repaired=0.8467 (delta=+0.3433)
   PT base:  best_acc=0.5033 status=COMPLETE ep=300 time=14.966s
-  MAS:      best_acc=0.7633 (vs_origin=+0.2600, vs_AT=-0.0833) status=COMPLETED ep=300 rounds=17 worker=379.997s llm=722.316s
 --
 === COMPARISON SUMMARY (AUTOTRAINER vs MAS) ===
 Case                                 | Issue        | AT_Orig | AT_Fix  | MAS     | MAS-Orig | MAS-AT   | MAS_Status
@@ -21,5 +20,6 @@ Case                                 | Issue        | AT_Orig | AT_Fix  | MAS   
 005_Circle_not_converge_863f97ee5552 | not_converge |  0.5633 |  0.8733 |  0.5233 |  -0.0400 |  -0.3500 | COMPLETED
 006_CIFAR-10_not_converge_06ba28bc33d2 | not_converge |  0.1216 |  0.6956 |  0.6636 |  +0.5420 |  -0.0320 | BUDGET_EXHAUSTED
 007_Blob_unstable_27244f57a791       | unstable     |  0.8600 |  0.8267 |  0.8533 |  -0.0067 |  +0.0267 | COMPLETED
+008_CIFAR-10_unstable_c73831df2399   | unstable     |  0.6107 |  0.6869 |  0.6971 |  +0.0864 |  +0.0102 | BUDGET_EXHAUSTED
 
-Done 7 cases -> /kaggle/working/results/autotrainer_50_qwen4b_v4/benchmark_progress.json
+Done 8 cases -> /kaggle/working/results/autotrainer_50_qwen4b_v4/benchmark_progress.json
