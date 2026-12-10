@@ -1,0 +1,12 @@
+{
+  "mode": "baseline",
+  "status": "COMPLETE",
+  "epochs_completed": 200,
+  "best_accuracy": 0.4033333333333333,
+  "final_accuracy": 0.4033333333333333,
+  "best_val_loss": 1.1077175251642863,
+  "final_val_loss": 1.1077175251642863,
+  "seconds": 12.017,
+  "error": null,
+  "best_checkpoint": "/kaggle/working/results/autotrainer_50_qwen4b_v4/013_Blob_not_converge_66c102a7acc5/baseline/epoch-0200.pt"
+}
