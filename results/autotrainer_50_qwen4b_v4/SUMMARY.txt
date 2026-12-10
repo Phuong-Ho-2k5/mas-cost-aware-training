@@ -1,5 +1,4 @@
-[1/17] 001_Blob_explode_86c9fb50f69b (Blob/explode, dev=cuda)
-  AT repo:  origin=0.4967 -> repaired=0.8433 (delta=+0.3467)
+[1/18] 001_Blob_explode_86c9fb50f69b (Blob/explode, dev=cuda)
 --
 === COMPARISON SUMMARY (AUTOTRAINER vs MAS) ===
 Case                                 | Issue        | AT_Orig | AT_Fix  | MAS     | MAS-Orig | MAS-AT   | MAS_Status
@@ -21,5 +20,6 @@ Case                                 | Issue        | AT_Orig | AT_Fix  | MAS   
 015_Blob_vanish_dc24443ad831         | vanish       |  0.4967 |  0.7867 |  0.7933 |  +0.2967 |  +0.0067 | COMPLETED
 016_Blob_vanish_197315b2caed         | vanish       |  0.5033 |  0.5933 |  0.6233 |  +0.1200 |  +0.0300 | COMPLETED
 017_Circle_explode_8e5c01c91505      | explode      |  0.0000 |  0.7733 |  0.7200 |  +0.7200 |  -0.0533 | COMPLETED
+018_Circle_explode_5ac3aa8a4955      | explode      |  0.0000 |  0.7333 |  0.7367 |  +0.7367 |  +0.0033 | COMPLETED
 
-Done 17 cases -> /kaggle/working/results/autotrainer_50_qwen4b_v4/benchmark_progress.json
+Done 18 cases -> /kaggle/working/results/autotrainer_50_qwen4b_v4/benchmark_progress.json
