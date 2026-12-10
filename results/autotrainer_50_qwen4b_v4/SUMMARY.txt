@@ -1,9 +1,8 @@
-[1/13] 001_Blob_explode_86c9fb50f69b (Blob/explode, dev=cuda)
+[1/14] 001_Blob_explode_86c9fb50f69b (Blob/explode, dev=cuda)
   AT repo:  origin=0.4967 -> repaired=0.8433 (delta=+0.3467)
   PT base:  best_acc=  -    status=NUMERICAL_ERROR ep=0 time=1.976s
   MAS:      best_acc=0.8600 (vs_origin=+0.3633, vs_AT=+0.0167) status=COMPLETED ep=320 rounds=23 worker=417.332s llm=842.663s
-[2/13] 002_CIFAR-10_explode_24f4eebff53e (CIFAR-10/explode, dev=cuda)
-  AT repo:  origin=0.1000 -> repaired=  -    (delta=   -   )
+[2/14] 002_CIFAR-10_explode_24f4eebff53e (CIFAR-10/explode, dev=cuda)
 --
 === COMPARISON SUMMARY (AUTOTRAINER vs MAS) ===
 Case                                 | Issue        | AT_Orig | AT_Fix  | MAS     | MAS-Orig | MAS-AT   | MAS_Status
@@ -21,5 +20,6 @@ Case                                 | Issue        | AT_Orig | AT_Fix  | MAS   
 011_Blob_explode_53b2630a5486        | explode      |  0.4967 |  0.6200 |  0.8267 |  +0.3300 |  +0.2067 | COMPLETED
 012_Blob_not_converge_6c04e00a1fa9   | not_converge |  0.4067 |  0.7167 |  0.8533 |  +0.4467 |  +0.1367 | COMPLETED
 013_Blob_not_converge_66c102a7acc5   | not_converge |  0.4033 |  0.7867 |  0.8433 |  +0.4400 |  +0.0567 | COMPLETED
+014_Blob_not_converge_ca84ea7daac5   | not_converge |  0.3567 |  0.7400 |  0.3567 |  +0.0000 |  -0.3833 | COMPLETED
 
-Done 13 cases -> /kaggle/working/results/autotrainer_50_qwen4b_v4/benchmark_progress.json
+Done 14 cases -> /kaggle/working/results/autotrainer_50_qwen4b_v4/benchmark_progress.json
