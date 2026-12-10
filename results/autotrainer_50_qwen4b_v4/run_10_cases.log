@@ -189,3 +189,47 @@ Case                                 | Issue        | AT_Orig | AT_Fix  | MAS   
 006_CIFAR-10_not_converge_06ba28bc33d2 | not_converge |  0.1216 |  0.6956 |  0.6636 |  +0.5420 |  -0.0320 | BUDGET_EXHAUSTED
 
 Done 6 cases -> /kaggle/working/results/autotrainer_50_qwen4b_v4/benchmark_progress.json
+[push] Synced case idx=5 (6/50, exit=0) -> github.com/Phuong-Ho-2k5/mas-cost-aware-training (khoa-results: results/autotrainer_50_qwen4b_v4/)
+
+>>> [2026-12-10 18:00:42] Running step 7/50 (indices=0,1,2,3,4,5,6) <<<
+[1/7] 001_Blob_explode_86c9fb50f69b (Blob/explode, dev=cuda)
+  AT repo:  origin=0.4967 -> repaired=0.8433 (delta=+0.3467)
+  PT base:  best_acc=  -    status=NUMERICAL_ERROR ep=0 time=1.976s
+  MAS:      best_acc=0.8600 (vs_origin=+0.3633, vs_AT=+0.0167) status=COMPLETED ep=320 rounds=23 worker=417.332s llm=842.663s
+[2/7] 002_CIFAR-10_explode_24f4eebff53e (CIFAR-10/explode, dev=cuda)
+  AT repo:  origin=0.1000 -> repaired=  -    (delta=   -   )
+  PT base:  best_acc=  -    status=NUMERICAL_ERROR ep=0 time=3.226s
+  MAS:      best_acc=0.7066 (vs_origin=+0.6066, vs_AT=   -   ) status=BUDGET_EXHAUSTED ep=34 rounds=9 worker=859.333s llm=487.342s
+[3/7] 003_Circle_vanish_eab4125ad239 (Circle/vanish, dev=cuda)
+  AT repo:  origin=0.5033 -> repaired=0.8467 (delta=+0.3433)
+  PT base:  best_acc=0.5033 status=COMPLETE ep=300 time=14.966s
+  MAS:      best_acc=0.7633 (vs_origin=+0.2600, vs_AT=-0.0833) status=COMPLETED ep=300 rounds=17 worker=379.997s llm=722.316s
+[4/7] 004_MNIST_vanish_de9cba3530ce (MNIST/vanish, dev=cuda)
+  AT repo:  origin=0.1135 -> repaired=0.9892 (delta=+0.8757)
+  PT base:  best_acc=0.9848 status=COMPLETE ep=70 time=578.492s
+  MAS:      best_acc=0.9848 (vs_origin=+0.8713, vs_AT=-0.0044) status=COMPLETED ep=70 rounds=10 worker=756.854s llm=251.357s
+[5/7] 005_Circle_not_converge_863f97ee5552 (Circle/not_converge, dev=cuda)
+  AT repo:  origin=0.5633 -> repaired=0.8733 (delta=+0.3100)
+  PT base:  best_acc=0.5567 status=COMPLETE ep=200 time=11.187s
+  MAS:      best_acc=0.5233 (vs_origin=-0.0400, vs_AT=-0.3500) status=COMPLETED ep=200 rounds=8 worker=247.702s llm=403.261s
+[6/7] 006_CIFAR-10_not_converge_06ba28bc33d2 (CIFAR-10/not_converge, dev=cuda)
+  AT repo:  origin=0.1216 -> repaired=0.6956 (delta=+0.5740)
+  PT base:  best_acc=0.1073 status=BUDGET_EXHAUSTED ep=57 time=899.267s
+  MAS:      best_acc=0.6636 (vs_origin=+0.5420, vs_AT=-0.0320) status=BUDGET_EXHAUSTED ep=40 rounds=10 worker=853.624s llm=505.074s
+[7/7] 007_Blob_unstable_27244f57a791 (Blob/unstable, dev=cuda)
+  AT repo:  origin=0.8600 -> repaired=0.8267 (delta=-0.0333)
+  PT base:  best_acc=0.8533 status=COMPLETE ep=200 time=17.964s
+  MAS:      best_acc=0.8533 (vs_origin=-0.0067, vs_AT=+0.0267) status=COMPLETED ep=200 rounds=11 worker=248.068s llm=435.38s
+
+=== COMPARISON SUMMARY (AUTOTRAINER vs MAS) ===
+Case                                 | Issue        | AT_Orig | AT_Fix  | MAS     | MAS-Orig | MAS-AT   | MAS_Status
+--------------------------------------------------------------------------------------------------------------------
+001_Blob_explode_86c9fb50f69b        | explode      |  0.4967 |  0.8433 |  0.8600 |  +0.3633 |  +0.0167 | COMPLETED
+002_CIFAR-10_explode_24f4eebff53e    | explode      |  0.1000 |       - |  0.7066 |  +0.6066 |        - | BUDGET_EXHAUSTED
+003_Circle_vanish_eab4125ad239       | vanish       |  0.5033 |  0.8467 |  0.7633 |  +0.2600 |  -0.0833 | COMPLETED
+004_MNIST_vanish_de9cba3530ce        | vanish       |  0.1135 |  0.9892 |  0.9848 |  +0.8713 |  -0.0044 | COMPLETED
+005_Circle_not_converge_863f97ee5552 | not_converge |  0.5633 |  0.8733 |  0.5233 |  -0.0400 |  -0.3500 | COMPLETED
+006_CIFAR-10_not_converge_06ba28bc33d2 | not_converge |  0.1216 |  0.6956 |  0.6636 |  +0.5420 |  -0.0320 | BUDGET_EXHAUSTED
+007_Blob_unstable_27244f57a791       | unstable     |  0.8600 |  0.8267 |  0.8533 |  -0.0067 |  +0.0267 | COMPLETED
+
+Done 7 cases -> /kaggle/working/results/autotrainer_50_qwen4b_v4/benchmark_progress.json
