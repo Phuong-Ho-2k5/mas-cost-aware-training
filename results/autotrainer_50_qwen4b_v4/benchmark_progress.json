@@ -1,6 +1,6 @@
 {
   "mode": "both",
-  "count": 14,
+  "count": 15,
   "rows": [
     {
       "slug": "001_Blob_explode_86c9fb50f69b",
@@ -476,6 +476,40 @@
         "llm_seconds": 475.756,
         "wall_seconds": 726.219,
         "best_checkpoint": "/kaggle/working/results/autotrainer_50_qwen4b_v4/014_Blob_not_converge_ca84ea7daac5/mas/segments/main-after-0000/epoch-0005.pt"
+      }
+    },
+    {
+      "slug": "015_Blob_vanish_dc24443ad831",
+      "case_id": "Blob/repaired/model_2569b90f-40f1-4f14-af2b-dc24443ad831",
+      "dataset": "Blob",
+      "primary_issue": "vanish",
+      "origin_best_acc": 0.49666666984558105,
+      "autotrainer_test_acc": 0.7866666913032532,
+      "device": "cuda",
+      "max_epochs": 300,
+      "baseline": {
+        "mode": "baseline",
+        "status": "COMPLETE",
+        "epochs_completed": 300,
+        "best_accuracy": 0.3566666666666667,
+        "final_accuracy": 0.30666666666666664,
+        "best_val_loss": 1.1003875398635865,
+        "final_val_loss": 1.100542777379354,
+        "seconds": 10.773,
+        "error": null,
+        "best_checkpoint": "/kaggle/working/results/autotrainer_50_qwen4b_v4/015_Blob_vanish_dc24443ad831/baseline/epoch-0010.pt"
+      },
+      "mas": {
+        "mode": "mas",
+        "status": "COMPLETED",
+        "reason": "Configured epoch limit reached",
+        "epochs_completed": 300,
+        "rounds": 17,
+        "best_accuracy": 0.7933333333333333,
+        "worker_seconds": 379.8,
+        "llm_seconds": 914.815,
+        "wall_seconds": 1295.479,
+        "best_checkpoint": "/kaggle/working/results/autotrainer_50_qwen4b_v4/015_Blob_vanish_dc24443ad831/mas/rounds/round-017/control/epoch-0300.pt"
       }
     }
   ]
