@@ -1,4 +1,3 @@
-=== COMPARISON SUMMARY (AUTOTRAINER vs MAS) ===
 Case                                 | Issue        | AT_Orig | AT_Fix  | MAS     | MAS-Orig | MAS-AT   | MAS_Status
 --------------------------------------------------------------------------------------------------------------------
 001_Blob_explode_86c9fb50f69b        | explode      |  0.4967 |  0.8433 |  0.8600 |  +0.3633 |  +0.0167 | COMPLETED
@@ -21,5 +20,6 @@ Case                                 | Issue        | AT_Orig | AT_Fix  | MAS   
 018_Circle_explode_5ac3aa8a4955      | explode      |  0.0000 |  0.7333 |  0.7367 |  +0.7367 |  +0.0033 | COMPLETED
 019_Circle_explode_fcf47e1b04da      | explode      |  0.0000 |  0.7533 |  0.8600 |  +0.8600 |  +0.1067 | COMPLETED
 020_Circle_not_converge_99c34e72dc2a | not_converge |  0.5067 |  0.7167 |  0.5200 |  +0.0133 |  -0.1967 | COMPLETED
+021_Circle_not_converge_2f3bf8979098 | not_converge |  0.4867 |  0.7967 |  0.4967 |  +0.0100 |  -0.3000 | COMPLETED
 
-Done 20 cases -> /kaggle/working/results/autotrainer_50_qwen4b_v4/benchmark_progress.json
+Done 21 cases -> /kaggle/working/results/autotrainer_50_qwen4b_v4/benchmark_progress.json
