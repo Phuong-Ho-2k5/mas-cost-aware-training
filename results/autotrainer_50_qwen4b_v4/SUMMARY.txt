@@ -1,11 +1,10 @@
-[1/11] 001_Blob_explode_86c9fb50f69b (Blob/explode, dev=cuda)
+[1/12] 001_Blob_explode_86c9fb50f69b (Blob/explode, dev=cuda)
   AT repo:  origin=0.4967 -> repaired=0.8433 (delta=+0.3467)
   PT base:  best_acc=  -    status=NUMERICAL_ERROR ep=0 time=1.976s
   MAS:      best_acc=0.8600 (vs_origin=+0.3633, vs_AT=+0.0167) status=COMPLETED ep=320 rounds=23 worker=417.332s llm=842.663s
-[2/11] 002_CIFAR-10_explode_24f4eebff53e (CIFAR-10/explode, dev=cuda)
+[2/12] 002_CIFAR-10_explode_24f4eebff53e (CIFAR-10/explode, dev=cuda)
   AT repo:  origin=0.1000 -> repaired=  -    (delta=   -   )
   PT base:  best_acc=  -    status=NUMERICAL_ERROR ep=0 time=3.226s
-  MAS:      best_acc=0.7066 (vs_origin=+0.6066, vs_AT=   -   ) status=BUDGET_EXHAUSTED ep=34 rounds=9 worker=859.333s llm=487.342s
 --
 === COMPARISON SUMMARY (AUTOTRAINER vs MAS) ===
 Case                                 | Issue        | AT_Orig | AT_Fix  | MAS     | MAS-Orig | MAS-AT   | MAS_Status
@@ -21,5 +20,6 @@ Case                                 | Issue        | AT_Orig | AT_Fix  | MAS   
 009_Circle_healthy_297b1bb9367e      | healthy      |       - |       - |  0.8700 |        - |        - | COMPLETED
 010_MNIST_healthy_256998b82423       | healthy      |       - |       - |  0.9888 |        - |        - | BUDGET_EXHAUSTED
 011_Blob_explode_53b2630a5486        | explode      |  0.4967 |  0.6200 |  0.8267 |  +0.3300 |  +0.2067 | COMPLETED
+012_Blob_not_converge_6c04e00a1fa9   | not_converge |  0.4067 |  0.7167 |  0.8533 |  +0.4467 |  +0.1367 | COMPLETED
 
-Done 11 cases -> /kaggle/working/results/autotrainer_50_qwen4b_v4/benchmark_progress.json
+Done 12 cases -> /kaggle/working/results/autotrainer_50_qwen4b_v4/benchmark_progress.json
