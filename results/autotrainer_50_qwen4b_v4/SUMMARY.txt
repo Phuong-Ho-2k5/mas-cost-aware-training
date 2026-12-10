@@ -1,18 +1,17 @@
-[1/4] 001_Blob_explode_86c9fb50f69b (Blob/explode, dev=cuda)
+[1/5] 001_Blob_explode_86c9fb50f69b (Blob/explode, dev=cuda)
   AT repo:  origin=0.4967 -> repaired=0.8433 (delta=+0.3467)
   PT base:  best_acc=  -    status=NUMERICAL_ERROR ep=0 time=1.976s
   MAS:      best_acc=0.8600 (vs_origin=+0.3633, vs_AT=+0.0167) status=COMPLETED ep=320 rounds=23 worker=417.332s llm=842.663s
-[2/4] 002_CIFAR-10_explode_24f4eebff53e (CIFAR-10/explode, dev=cuda)
+[2/5] 002_CIFAR-10_explode_24f4eebff53e (CIFAR-10/explode, dev=cuda)
   AT repo:  origin=0.1000 -> repaired=  -    (delta=   -   )
   PT base:  best_acc=  -    status=NUMERICAL_ERROR ep=0 time=3.226s
   MAS:      best_acc=0.7066 (vs_origin=+0.6066, vs_AT=   -   ) status=BUDGET_EXHAUSTED ep=34 rounds=9 worker=859.333s llm=487.342s
-[3/4] 003_Circle_vanish_eab4125ad239 (Circle/vanish, dev=cuda)
+[3/5] 003_Circle_vanish_eab4125ad239 (Circle/vanish, dev=cuda)
   AT repo:  origin=0.5033 -> repaired=0.8467 (delta=+0.3433)
   PT base:  best_acc=0.5033 status=COMPLETE ep=300 time=14.966s
   MAS:      best_acc=0.7633 (vs_origin=+0.2600, vs_AT=-0.0833) status=COMPLETED ep=300 rounds=17 worker=379.997s llm=722.316s
-[4/4] 004_MNIST_vanish_de9cba3530ce (MNIST/vanish, dev=cuda)
+[4/5] 004_MNIST_vanish_de9cba3530ce (MNIST/vanish, dev=cuda)
   AT repo:  origin=0.1135 -> repaired=0.9892 (delta=+0.8757)
-  0%|          | 0.00/9.91M [00:00<?, ?B/s]  3%|▎         | 328k/9.91M [00:00<00:03, 2.75MB/s] 51%|█████     | 5.01M/9.91M [00:00<00:00, 24.0MB/s]100%|██████████| 9.91M/9.91M [00:00<00:00, 35.3MB/s]
 --
 === COMPARISON SUMMARY (AUTOTRAINER vs MAS) ===
 Case                                 | Issue        | AT_Orig | AT_Fix  | MAS     | MAS-Orig | MAS-AT   | MAS_Status
@@ -21,5 +20,6 @@ Case                                 | Issue        | AT_Orig | AT_Fix  | MAS   
 002_CIFAR-10_explode_24f4eebff53e    | explode      |  0.1000 |       - |  0.7066 |  +0.6066 |        - | BUDGET_EXHAUSTED
 003_Circle_vanish_eab4125ad239       | vanish       |  0.5033 |  0.8467 |  0.7633 |  +0.2600 |  -0.0833 | COMPLETED
 004_MNIST_vanish_de9cba3530ce        | vanish       |  0.1135 |  0.9892 |  0.9848 |  +0.8713 |  -0.0044 | COMPLETED
+005_Circle_not_converge_863f97ee5552 | not_converge |  0.5633 |  0.8733 |  0.5233 |  -0.0400 |  -0.3500 | COMPLETED
 
-Done 4 cases -> /kaggle/working/results/autotrainer_50_qwen4b_v4/benchmark_progress.json
+Done 5 cases -> /kaggle/working/results/autotrainer_50_qwen4b_v4/benchmark_progress.json
