@@ -1,6 +1,6 @@
 {
   "mode": "both",
-  "count": 42,
+  "count": 43,
   "rows": [
     {
       "slug": "001_Blob_explode_86c9fb50f69b",
@@ -1428,6 +1428,40 @@
         "llm_seconds": 182.663,
         "wall_seconds": 1048.398,
         "best_checkpoint": "/kaggle/working/results/autotrainer_50_qwen4b_v4/042_CIFAR-10_vanish_43e9fe86ddba/mas/segments/main-after-0044/epoch-0045.pt"
+      }
+    },
+    {
+      "slug": "043_Blob_explode_7784276ff65f",
+      "case_id": "Blob/repaired/model_9b8bdaab-509f-4e64-b8e8-7784276ff65f",
+      "dataset": "Blob",
+      "primary_issue": "explode",
+      "origin_best_acc": 0.49666666984558105,
+      "autotrainer_test_acc": 0.846666693687439,
+      "device": "cuda",
+      "max_epochs": 360,
+      "baseline": {
+        "mode": "baseline",
+        "status": "NUMERICAL_ERROR",
+        "epochs_completed": 0,
+        "best_accuracy": null,
+        "final_accuracy": null,
+        "best_val_loss": null,
+        "final_val_loss": null,
+        "seconds": 1.855,
+        "error": null,
+        "best_checkpoint": null
+      },
+      "mas": {
+        "mode": "mas",
+        "status": "COMPLETED",
+        "reason": "Configured epoch limit reached",
+        "epochs_completed": 360,
+        "rounds": 18,
+        "best_accuracy": 0.7866666666666666,
+        "worker_seconds": 465.093,
+        "llm_seconds": 874.264,
+        "wall_seconds": 1340.297,
+        "best_checkpoint": "/kaggle/working/results/autotrainer_50_qwen4b_v4/043_Blob_explode_7784276ff65f/mas/segments/main-after-0030/epoch-0034.pt"
       }
     }
   ]
