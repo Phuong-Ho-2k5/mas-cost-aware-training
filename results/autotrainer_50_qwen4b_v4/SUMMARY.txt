@@ -1,7 +1,6 @@
-[1/15] 001_Blob_explode_86c9fb50f69b (Blob/explode, dev=cuda)
+[1/16] 001_Blob_explode_86c9fb50f69b (Blob/explode, dev=cuda)
   AT repo:  origin=0.4967 -> repaired=0.8433 (delta=+0.3467)
   PT base:  best_acc=  -    status=NUMERICAL_ERROR ep=0 time=1.976s
-  MAS:      best_acc=0.8600 (vs_origin=+0.3633, vs_AT=+0.0167) status=COMPLETED ep=320 rounds=23 worker=417.332s llm=842.663s
 --
 === COMPARISON SUMMARY (AUTOTRAINER vs MAS) ===
 Case                                 | Issue        | AT_Orig | AT_Fix  | MAS     | MAS-Orig | MAS-AT   | MAS_Status
@@ -21,5 +20,6 @@ Case                                 | Issue        | AT_Orig | AT_Fix  | MAS   
 013_Blob_not_converge_66c102a7acc5   | not_converge |  0.4033 |  0.7867 |  0.8433 |  +0.4400 |  +0.0567 | COMPLETED
 014_Blob_not_converge_ca84ea7daac5   | not_converge |  0.3567 |  0.7400 |  0.3567 |  +0.0000 |  -0.3833 | COMPLETED
 015_Blob_vanish_dc24443ad831         | vanish       |  0.4967 |  0.7867 |  0.7933 |  +0.2967 |  +0.0067 | COMPLETED
+016_Blob_vanish_197315b2caed         | vanish       |  0.5033 |  0.5933 |  0.6233 |  +0.1200 |  +0.0300 | COMPLETED
 
-Done 15 cases -> /kaggle/working/results/autotrainer_50_qwen4b_v4/benchmark_progress.json
+Done 16 cases -> /kaggle/working/results/autotrainer_50_qwen4b_v4/benchmark_progress.json
