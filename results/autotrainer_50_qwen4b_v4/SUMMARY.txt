@@ -21,5 +21,5 @@ Case                                 | Issue        | AT_Orig | AT_Fix  | MAS   
 019_Circle_explode_fcf47e1b04da      | explode      |  0.0000 |  0.7533 |  0.8600 |  +0.8600 |  +0.1067 | COMPLETED
 020_Circle_not_converge_99c34e72dc2a | not_converge |  0.5067 |  0.7167 |  0.5200 |  +0.0133 |  -0.1967 | COMPLETED
 021_Circle_not_converge_2f3bf8979098 | not_converge |  0.4867 |  0.7967 |  0.4967 |  +0.0100 |  -0.3000 | COMPLETED
+022_Circle_unstable_8917340b375e     | unstable     |  0.8767 |  0.8600 |  0.8733 |  -0.0033 |  +0.0133 | COMPLETED
 
-Done 21 cases -> /kaggle/working/results/autotrainer_50_qwen4b_v4/benchmark_progress.json
