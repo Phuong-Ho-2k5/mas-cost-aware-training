@@ -1,6 +1,6 @@
 {
   "mode": "both",
-  "count": 31,
+  "count": 32,
   "rows": [
     {
       "slug": "001_Blob_explode_86c9fb50f69b",
@@ -1054,6 +1054,40 @@
         "llm_seconds": 498.206,
         "wall_seconds": 877.305,
         "best_checkpoint": "/kaggle/working/results/autotrainer_50_qwen4b_v4/031_Blob_healthy_848ae8ef650f/mas/segments/main-after-0260/epoch-0265.pt"
+      }
+    },
+    {
+      "slug": "032_CIFAR-10_healthy_159f5c29b186",
+      "case_id": "CIFAR-10/normal/model_random_f0ac943b-de29-4a34-b5f3-159f5c29b186",
+      "dataset": "CIFAR-10",
+      "primary_issue": "healthy",
+      "origin_best_acc": null,
+      "autotrainer_test_acc": null,
+      "device": "cuda",
+      "max_epochs": 60,
+      "baseline": {
+        "mode": "baseline",
+        "status": "BUDGET_EXHAUSTED",
+        "epochs_completed": 53,
+        "best_accuracy": 0.7037,
+        "final_accuracy": 0.6779,
+        "best_val_loss": 0.9034666400909424,
+        "final_val_loss": 3.0218520248413085,
+        "seconds": 899.049,
+        "error": null,
+        "best_checkpoint": "/kaggle/working/results/autotrainer_50_qwen4b_v4/032_CIFAR-10_healthy_159f5c29b186/baseline/epoch-0011.pt"
+      },
+      "mas": {
+        "mode": "mas",
+        "status": "BUDGET_EXHAUSTED",
+        "reason": "Insufficient budget for another complete epoch",
+        "epochs_completed": 39,
+        "rounds": 10,
+        "best_accuracy": 0.7161,
+        "worker_seconds": 846.15,
+        "llm_seconds": 515.096,
+        "wall_seconds": 1363.417,
+        "best_checkpoint": "/kaggle/working/results/autotrainer_50_qwen4b_v4/032_CIFAR-10_healthy_159f5c29b186/mas/rounds/round-002/trial-1/epoch-0011.pt"
       }
     }
   ]
