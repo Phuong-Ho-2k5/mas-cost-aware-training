@@ -1,6 +1,6 @@
 {
   "mode": "both",
-  "count": 49,
+  "count": 50,
   "rows": [
     {
       "slug": "001_Blob_explode_86c9fb50f69b",
@@ -1666,6 +1666,40 @@
         "llm_seconds": 503.076,
         "wall_seconds": 1210.872,
         "best_checkpoint": "/kaggle/working/results/autotrainer_50_qwen4b_v4/049_MNIST_not_converge_5e8611380c8b/mas/segments/main-after-0005/epoch-0010.pt"
+      }
+    },
+    {
+      "slug": "050_CIFAR-10_explode_7955d30ec997",
+      "case_id": "CIFAR-10/repaired/model_39a07f05-36d9-4404-bd8e-7955d30ec997",
+      "dataset": "CIFAR-10",
+      "primary_issue": "explode",
+      "origin_best_acc": 0.10000000149011612,
+      "autotrainer_test_acc": 0.6743000149726868,
+      "device": "cuda",
+      "max_epochs": 65,
+      "baseline": {
+        "mode": "baseline",
+        "status": "NUMERICAL_ERROR",
+        "epochs_completed": 0,
+        "best_accuracy": null,
+        "final_accuracy": null,
+        "best_val_loss": null,
+        "final_val_loss": null,
+        "seconds": 1.708,
+        "error": null,
+        "best_checkpoint": null
+      },
+      "mas": {
+        "mode": "mas",
+        "status": "BUDGET_EXHAUSTED",
+        "reason": "Insufficient budget for another complete epoch",
+        "epochs_completed": 40,
+        "rounds": 11,
+        "best_accuracy": 0.7012,
+        "worker_seconds": 865.394,
+        "llm_seconds": 599.537,
+        "wall_seconds": 1467.238,
+        "best_checkpoint": "/kaggle/working/results/autotrainer_50_qwen4b_v4/050_CIFAR-10_explode_7955d30ec997/mas/rounds/round-002/trial-1/epoch-0011.pt"
       }
     }
   ]
