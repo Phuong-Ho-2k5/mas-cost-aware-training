@@ -1,0 +1,12 @@
+{
+  "mode": "baseline",
+  "status": "BUDGET_EXHAUSTED",
+  "epochs_completed": 44,
+  "best_accuracy": 0.1001,
+  "final_accuracy": 0.1001,
+  "best_val_loss": 2.308901859283447,
+  "final_val_loss": 2.332281787109375,
+  "seconds": 899.136,
+  "error": null,
+  "best_checkpoint": "/kaggle/working/results/autotrainer_50_qwen4b_v4/046_CIFAR-10_not_converge_e01aad3505ab/baseline/epoch-0023.pt"
+}
