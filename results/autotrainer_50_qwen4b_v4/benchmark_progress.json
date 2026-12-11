@@ -1,6 +1,6 @@
 {
   "mode": "both",
-  "count": 17,
+  "count": 18,
   "rows": [
     {
       "slug": "001_Blob_explode_86c9fb50f69b",
@@ -578,6 +578,40 @@
         "llm_seconds": 1348.71,
         "wall_seconds": 1919.213,
         "best_checkpoint": "/kaggle/working/results/autotrainer_50_qwen4b_v4/017_Circle_explode_8e5c01c91505/mas/segments/main-after-0310/epoch-0312.pt"
+      }
+    },
+    {
+      "slug": "018_Circle_explode_5ac3aa8a4955",
+      "case_id": "Circle/repaired/model_636bde2e-f805-46c6-a115-5ac3aa8a4955",
+      "dataset": "Circle",
+      "primary_issue": "explode",
+      "origin_best_acc": 0.0,
+      "autotrainer_test_acc": 0.7333333492279053,
+      "device": "cuda",
+      "max_epochs": 440,
+      "baseline": {
+        "mode": "baseline",
+        "status": "NUMERICAL_ERROR",
+        "epochs_completed": 0,
+        "best_accuracy": null,
+        "final_accuracy": null,
+        "best_val_loss": null,
+        "final_val_loss": null,
+        "seconds": 1.81,
+        "error": null,
+        "best_checkpoint": null
+      },
+      "mas": {
+        "mode": "mas",
+        "status": "COMPLETED",
+        "reason": "Configured epoch limit reached",
+        "epochs_completed": 440,
+        "rounds": 23,
+        "best_accuracy": 0.7366666666666667,
+        "worker_seconds": 579.482,
+        "llm_seconds": 827.612,
+        "wall_seconds": 1408.321,
+        "best_checkpoint": "/kaggle/working/results/autotrainer_50_qwen4b_v4/018_Circle_explode_5ac3aa8a4955/mas/segments/main-after-0055/epoch-0059.pt"
       }
     }
   ]
