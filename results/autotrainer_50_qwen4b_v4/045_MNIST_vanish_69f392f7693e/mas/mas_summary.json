@@ -1,0 +1,12 @@
+{
+  "mode": "mas",
+  "status": "BUDGET_EXHAUSTED",
+  "reason": "Insufficient budget for another complete epoch",
+  "epochs_completed": 77,
+  "rounds": 20,
+  "best_accuracy": 0.9848,
+  "worker_seconds": 841.518,
+  "llm_seconds": 496.773,
+  "wall_seconds": 1338.867,
+  "best_checkpoint": "/kaggle/working/results/autotrainer_50_qwen4b_v4/045_MNIST_vanish_69f392f7693e/mas/segments/main-after-0074/epoch-0075.pt"
+}
