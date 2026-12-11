@@ -1,6 +1,6 @@
 {
   "mode": "both",
-  "count": 33,
+  "count": 34,
   "rows": [
     {
       "slug": "001_Blob_explode_86c9fb50f69b",
@@ -1122,6 +1122,40 @@
         "llm_seconds": 180.926,
         "wall_seconds": 743.52,
         "best_checkpoint": "/kaggle/working/results/autotrainer_50_qwen4b_v4/033_MNIST_explode_8206fe3bcb5a/mas/segments/main-after-0045/epoch-0050.pt"
+      }
+    },
+    {
+      "slug": "034_CIFAR-10_vanish_875d6d33d30a",
+      "case_id": "CIFAR-10/repaired/model_1d575a45-92a6-4f84-8b1f-875d6d33d30a",
+      "dataset": "CIFAR-10",
+      "primary_issue": "vanish",
+      "origin_best_acc": 0.10000000149011612,
+      "autotrainer_test_acc": 0.6292999982833862,
+      "device": "cuda",
+      "max_epochs": 70,
+      "baseline": {
+        "mode": "baseline",
+        "status": "BUDGET_EXHAUSTED",
+        "epochs_completed": 48,
+        "best_accuracy": 0.5869,
+        "final_accuracy": 0.5786,
+        "best_val_loss": 1.2052569490432739,
+        "final_val_loss": 1.4445879762649536,
+        "seconds": 899.116,
+        "error": null,
+        "best_checkpoint": "/kaggle/working/results/autotrainer_50_qwen4b_v4/034_CIFAR-10_vanish_875d6d33d30a/baseline/epoch-0036.pt"
+      },
+      "mas": {
+        "mode": "mas",
+        "status": "BUDGET_EXHAUSTED",
+        "reason": "Insufficient budget for another complete epoch",
+        "epochs_completed": 42,
+        "rounds": 10,
+        "best_accuracy": 0.5869,
+        "worker_seconds": 841.724,
+        "llm_seconds": 319.304,
+        "wall_seconds": 1163.168,
+        "best_checkpoint": "/kaggle/working/results/autotrainer_50_qwen4b_v4/034_CIFAR-10_vanish_875d6d33d30a/mas/segments/main-after-0035/epoch-0036.pt"
       }
     }
   ]
