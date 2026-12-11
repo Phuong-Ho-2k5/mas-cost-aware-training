@@ -3879,3 +3879,202 @@ Case                                 | Issue        | AT_Orig | AT_Fix  | MAS   
 037_MNIST_not_converge_a754441a5e43  | not_converge |  0.1219 |  0.9912 |  0.9899 |  +0.8680 |  -0.0013 | BUDGET_EXHAUSTED
 
 Done 37 cases -> /kaggle/working/results/autotrainer_50_qwen4b_v4/benchmark_progress.json
+[push] Synced case idx=36 (37/50, exit=0) -> github.com/Phuong-Ho-2k5/mas-cost-aware-training (khoa-results: results/autotrainer_50_qwen4b_v4/)
+
+>>> [2026-12-11 12:35:38] Running step 38/50 (indices=0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37) <<<
+[1/38] 001_Blob_explode_86c9fb50f69b (Blob/explode, dev=cuda)
+  AT repo:  origin=0.4967 -> repaired=0.8433 (delta=+0.3467)
+  PT base:  best_acc=  -    status=NUMERICAL_ERROR ep=0 time=1.976s
+  MAS:      best_acc=0.8600 (vs_origin=+0.3633, vs_AT=+0.0167) status=COMPLETED ep=320 rounds=23 worker=417.332s llm=842.663s
+[2/38] 002_CIFAR-10_explode_24f4eebff53e (CIFAR-10/explode, dev=cuda)
+  AT repo:  origin=0.1000 -> repaired=  -    (delta=   -   )
+  PT base:  best_acc=  -    status=NUMERICAL_ERROR ep=0 time=3.226s
+  MAS:      best_acc=0.7066 (vs_origin=+0.6066, vs_AT=   -   ) status=BUDGET_EXHAUSTED ep=34 rounds=9 worker=859.333s llm=487.342s
+[3/38] 003_Circle_vanish_eab4125ad239 (Circle/vanish, dev=cuda)
+  AT repo:  origin=0.5033 -> repaired=0.8467 (delta=+0.3433)
+  PT base:  best_acc=0.5033 status=COMPLETE ep=300 time=14.966s
+  MAS:      best_acc=0.7633 (vs_origin=+0.2600, vs_AT=-0.0833) status=COMPLETED ep=300 rounds=17 worker=379.997s llm=722.316s
+[4/38] 004_MNIST_vanish_de9cba3530ce (MNIST/vanish, dev=cuda)
+  AT repo:  origin=0.1135 -> repaired=0.9892 (delta=+0.8757)
+  PT base:  best_acc=0.9848 status=COMPLETE ep=70 time=578.492s
+  MAS:      best_acc=0.9848 (vs_origin=+0.8713, vs_AT=-0.0044) status=COMPLETED ep=70 rounds=10 worker=756.854s llm=251.357s
+[5/38] 005_Circle_not_converge_863f97ee5552 (Circle/not_converge, dev=cuda)
+  AT repo:  origin=0.5633 -> repaired=0.8733 (delta=+0.3100)
+  PT base:  best_acc=0.5567 status=COMPLETE ep=200 time=11.187s
+  MAS:      best_acc=0.5233 (vs_origin=-0.0400, vs_AT=-0.3500) status=COMPLETED ep=200 rounds=8 worker=247.702s llm=403.261s
+[6/38] 006_CIFAR-10_not_converge_06ba28bc33d2 (CIFAR-10/not_converge, dev=cuda)
+  AT repo:  origin=0.1216 -> repaired=0.6956 (delta=+0.5740)
+  PT base:  best_acc=0.1073 status=BUDGET_EXHAUSTED ep=57 time=899.267s
+  MAS:      best_acc=0.6636 (vs_origin=+0.5420, vs_AT=-0.0320) status=BUDGET_EXHAUSTED ep=40 rounds=10 worker=853.624s llm=505.074s
+[7/38] 007_Blob_unstable_27244f57a791 (Blob/unstable, dev=cuda)
+  AT repo:  origin=0.8600 -> repaired=0.8267 (delta=-0.0333)
+  PT base:  best_acc=0.8533 status=COMPLETE ep=200 time=17.964s
+  MAS:      best_acc=0.8533 (vs_origin=-0.0067, vs_AT=+0.0267) status=COMPLETED ep=200 rounds=11 worker=248.068s llm=435.38s
+[8/38] 008_CIFAR-10_unstable_c73831df2399 (CIFAR-10/unstable, dev=cuda)
+  AT repo:  origin=0.6107 -> repaired=0.6869 (delta=+0.0762)
+  PT base:  best_acc=0.6731 status=COMPLETE ep=50 time=845.226s
+  MAS:      best_acc=0.6971 (vs_origin=+0.0864, vs_AT=+0.0102) status=BUDGET_EXHAUSTED ep=44 rounds=11 worker=862.648s llm=622.658s
+[9/38] 009_Circle_healthy_297b1bb9367e (Circle/healthy, dev=cuda)
+  AT repo:  origin=  -    -> repaired=  -    (delta=   -   )
+  PT base:  best_acc=0.8700 status=COMPLETE ep=200 time=16.292s
+  MAS:      best_acc=0.8700 (vs_origin=   -   , vs_AT=   -   ) status=COMPLETED ep=200 rounds=15 worker=254.742s llm=402.259s
+[10/38] 010_MNIST_healthy_256998b82423 (MNIST/healthy, dev=cuda)
+  AT repo:  origin=  -    -> repaired=  -    (delta=   -   )
+  PT base:  best_acc=0.9888 status=COMPLETE ep=90 time=737.841s
+  MAS:      best_acc=0.9888 (vs_origin=   -   , vs_AT=   -   ) status=BUDGET_EXHAUSTED ep=73 rounds=14 worker=852.074s llm=786.085s
+[11/38] 011_Blob_explode_53b2630a5486 (Blob/explode, dev=cuda)
+  AT repo:  origin=0.4967 -> repaired=0.6200 (delta=+0.1233)
+  PT base:  best_acc=  -    status=NUMERICAL_ERROR ep=0 time=1.815s
+  MAS:      best_acc=0.8267 (vs_origin=+0.3300, vs_AT=+0.2067) status=COMPLETED ep=340 rounds=30 worker=435.526s llm=1025.147s
+[12/38] 012_Blob_not_converge_6c04e00a1fa9 (Blob/not_converge, dev=cuda)
+  AT repo:  origin=0.4067 -> repaired=0.7167 (delta=+0.3100)
+  PT base:  best_acc=0.4067 status=COMPLETE ep=200 time=6.251s
+  MAS:      best_acc=0.8533 (vs_origin=+0.4467, vs_AT=+0.1367) status=COMPLETED ep=200 rounds=19 worker=247.08s llm=598.282s
+[13/38] 013_Blob_not_converge_66c102a7acc5 (Blob/not_converge, dev=cuda)
+  AT repo:  origin=0.4033 -> repaired=0.7867 (delta=+0.3833)
+  PT base:  best_acc=0.4033 status=COMPLETE ep=200 time=12.017s
+  MAS:      best_acc=0.8433 (vs_origin=+0.4400, vs_AT=+0.0567) status=COMPLETED ep=200 rounds=20 worker=257.573s llm=531.552s
+[14/38] 014_Blob_not_converge_ca84ea7daac5 (Blob/not_converge, dev=cuda)
+  AT repo:  origin=0.3567 -> repaired=0.7400 (delta=+0.3833)
+  PT base:  best_acc=0.3567 status=COMPLETE ep=200 time=7.793s
+  MAS:      best_acc=0.3567 (vs_origin=+0.0000, vs_AT=-0.3833) status=COMPLETED ep=200 rounds=9 worker=249.988s llm=475.756s
+[15/38] 015_Blob_vanish_dc24443ad831 (Blob/vanish, dev=cuda)
+  AT repo:  origin=0.4967 -> repaired=0.7867 (delta=+0.2900)
+  PT base:  best_acc=0.3567 status=COMPLETE ep=300 time=10.773s
+  MAS:      best_acc=0.7933 (vs_origin=+0.2967, vs_AT=+0.0067) status=COMPLETED ep=300 rounds=17 worker=379.8s llm=914.815s
+[16/38] 016_Blob_vanish_197315b2caed (Blob/vanish, dev=cuda)
+  AT repo:  origin=0.5033 -> repaired=0.5933 (delta=+0.0900)
+  PT base:  best_acc=0.3367 status=COMPLETE ep=320 time=11.226s
+  MAS:      best_acc=0.6233 (vs_origin=+0.1200, vs_AT=+0.0300) status=COMPLETED ep=320 rounds=14 worker=397.296s llm=594.478s
+[17/38] 017_Circle_explode_8e5c01c91505 (Circle/explode, dev=cuda)
+  AT repo:  origin=0.0000 -> repaired=0.7733 (delta=+0.7733)
+  PT base:  best_acc=  -    status=NUMERICAL_ERROR ep=0 time=1.804s
+  MAS:      best_acc=0.7200 (vs_origin=+0.7200, vs_AT=-0.0533) status=COMPLETED ep=420 rounds=32 worker=569.088s llm=1348.71s
+[18/38] 018_Circle_explode_5ac3aa8a4955 (Circle/explode, dev=cuda)
+  AT repo:  origin=0.0000 -> repaired=0.7333 (delta=+0.7333)
+  PT base:  best_acc=  -    status=NUMERICAL_ERROR ep=0 time=1.81s
+  MAS:      best_acc=0.7367 (vs_origin=+0.7367, vs_AT=+0.0033) status=COMPLETED ep=440 rounds=23 worker=579.482s llm=827.612s
+[19/38] 019_Circle_explode_fcf47e1b04da (Circle/explode, dev=cuda)
+  AT repo:  origin=0.0000 -> repaired=0.7533 (delta=+0.7533)
+  PT base:  best_acc=  -    status=NUMERICAL_ERROR ep=0 time=2.06s
+  MAS:      best_acc=0.8600 (vs_origin=+0.8600, vs_AT=+0.1067) status=COMPLETED ep=340 rounds=16 worker=445.039s llm=841.686s
+[20/38] 020_Circle_not_converge_99c34e72dc2a (Circle/not_converge, dev=cuda)
+  AT repo:  origin=0.5067 -> repaired=0.7167 (delta=+0.2100)
+  PT base:  best_acc=0.5067 status=COMPLETE ep=200 time=5.93s
+  MAS:      best_acc=0.5200 (vs_origin=+0.0133, vs_AT=-0.1967) status=COMPLETED ep=200 rounds=9 worker=251.845s llm=441.514s
+[21/38] 021_Circle_not_converge_2f3bf8979098 (Circle/not_converge, dev=cuda)
+  AT repo:  origin=0.4867 -> repaired=0.7967 (delta=+0.3100)
+  PT base:  best_acc=0.4867 status=COMPLETE ep=500 time=73.469s
+  MAS:      best_acc=0.4967 (vs_origin=+0.0100, vs_AT=-0.3000) status=COMPLETED ep=500 rounds=15 worker=731.935s llm=838.57s
+[22/38] 022_Circle_unstable_8917340b375e (Circle/unstable, dev=cuda)
+  AT repo:  origin=0.8767 -> repaired=0.8600 (delta=-0.0167)
+  PT base:  best_acc=0.8867 status=COMPLETE ep=500 time=49.596s
+  MAS:      best_acc=0.8733 (vs_origin=-0.0033, vs_AT=+0.0133) status=COMPLETED ep=500 rounds=16 worker=733.003s llm=829.056s
+[23/38] 023_Circle_vanish_e648d71ae3ab (Circle/vanish, dev=cuda)
+  AT repo:  origin=0.5033 -> repaired=0.7633 (delta=+0.2600)
+  PT base:  best_acc=0.5033 status=COMPLETE ep=300 time=18.232s
+  MAS:      best_acc=0.5033 (vs_origin=+0.0000, vs_AT=-0.2600) status=COMPLETED ep=300 rounds=13 worker=414.923s llm=479.561s
+[24/38] 024_Circle_vanish_c8da2333c5bc (Circle/vanish, dev=cuda)
+  AT repo:  origin=0.5033 -> repaired=0.7067 (delta=+0.2033)
+  PT base:  best_acc=0.5033 status=COMPLETE ep=300 time=18.654s
+  MAS:      best_acc=0.7067 (vs_origin=+0.2033, vs_AT=+0.0000) status=COMPLETED ep=300 rounds=13 worker=431.83s llm=659.774s
+[25/38] 025_Blob_healthy_5ebd017bdfa9 (Blob/healthy, dev=cuda)
+  AT repo:  origin=  -    -> repaired=  -    (delta=   -   )
+  PT base:  best_acc=0.8100 status=COMPLETE ep=400 time=15.301s
+  MAS:      best_acc=0.8633 (vs_origin=   -   , vs_AT=   -   ) status=COMPLETED ep=400 rounds=20 worker=518.21s llm=884.001s
+[26/38] 026_Blob_healthy_04597f6b22b2 (Blob/healthy, dev=cuda)
+  AT repo:  origin=  -    -> repaired=  -    (delta=   -   )
+  PT base:  best_acc=0.5200 status=COMPLETE ep=200 time=10.841s
+  MAS:      best_acc=0.5200 (vs_origin=   -   , vs_AT=   -   ) status=COMPLETED ep=200 rounds=8 worker=247.005s llm=341.553s
+[27/38] 027_CIFAR-10_healthy_c7b563508209 (CIFAR-10/healthy, dev=cuda)
+  AT repo:  origin=  -    -> repaired=  -    (delta=   -   )
+  PT base:  best_acc=0.6587 status=BUDGET_EXHAUSTED ep=52 time=899.285s
+  MAS:      best_acc=0.6475 (vs_origin=   -   , vs_AT=   -   ) status=BUDGET_EXHAUSTED ep=45 rounds=13 worker=849.46s llm=381.978s
+[28/38] 028_CIFAR-10_healthy_439b5e7e0b01 (CIFAR-10/healthy, dev=cuda)
+  AT repo:  origin=  -    -> repaired=  -    (delta=   -   )
+  PT base:  best_acc=0.6768 status=BUDGET_EXHAUSTED ep=47 time=899.059s
+  MAS:      best_acc=0.6768 (vs_origin=   -   , vs_AT=   -   ) status=BUDGET_EXHAUSTED ep=37 rounds=8 worker=846.167s llm=320.046s
+[29/38] 029_Circle_healthy_fe4b32a19c91 (Circle/healthy, dev=cuda)
+  AT repo:  origin=  -    -> repaired=  -    (delta=   -   )
+  PT base:  best_acc=0.8767 status=COMPLETE ep=500 time=103.717s
+  MAS:      best_acc=0.8767 (vs_origin=   -   , vs_AT=   -   ) status=COMPLETED ep=500 rounds=30 worker=720.068s llm=955.444s
+[30/38] 030_MNIST_healthy_fc4fadd67524 (MNIST/healthy, dev=cuda)
+  AT repo:  origin=  -    -> repaired=  -    (delta=   -   )
+  PT base:  best_acc=0.9035 status=BUDGET_EXHAUSTED ep=63 time=897.295s
+  MAS:      best_acc=0.8947 (vs_origin=   -   , vs_AT=   -   ) status=BUDGET_EXHAUSTED ep=55 rounds=15 worker=844.033s llm=100.138s
+[31/38] 031_Blob_healthy_848ae8ef650f (Blob/healthy, dev=cuda)
+  AT repo:  origin=  -    -> repaired=  -    (delta=   -   )
+  PT base:  best_acc=0.8533 status=COMPLETE ep=300 time=10.014s
+  MAS:      best_acc=0.8533 (vs_origin=   -   , vs_AT=   -   ) status=COMPLETED ep=300 rounds=22 worker=378.357s llm=498.206s
+[32/38] 032_CIFAR-10_healthy_159f5c29b186 (CIFAR-10/healthy, dev=cuda)
+  AT repo:  origin=  -    -> repaired=  -    (delta=   -   )
+  PT base:  best_acc=0.7037 status=BUDGET_EXHAUSTED ep=53 time=899.049s
+  MAS:      best_acc=0.7161 (vs_origin=   -   , vs_AT=   -   ) status=BUDGET_EXHAUSTED ep=39 rounds=10 worker=846.15s llm=515.096s
+[33/38] 033_MNIST_explode_8206fe3bcb5a (MNIST/explode, dev=cuda)
+  AT repo:  origin=0.1135 -> repaired=0.9733 (delta=+0.8598)
+  PT base:  best_acc=0.1135 status=COMPLETE ep=50 time=411.843s
+  MAS:      best_acc=0.9881 (vs_origin=+0.8746, vs_AT=+0.0148) status=COMPLETED ep=50 rounds=7 worker=562.309s llm=180.926s
+[34/38] 034_CIFAR-10_vanish_875d6d33d30a (CIFAR-10/vanish, dev=cuda)
+  AT repo:  origin=0.1000 -> repaired=0.6293 (delta=+0.5293)
+  PT base:  best_acc=0.5869 status=BUDGET_EXHAUSTED ep=48 time=899.116s
+  MAS:      best_acc=0.5869 (vs_origin=+0.4869, vs_AT=-0.0424) status=BUDGET_EXHAUSTED ep=42 rounds=10 worker=841.724s llm=319.304s
+[35/38] 035_Blob_explode_4f8d170addab (Blob/explode, dev=cuda)
+  AT repo:  origin=0.4967 -> repaired=0.8133 (delta=+0.3167)
+  PT base:  best_acc=  -    status=NUMERICAL_ERROR ep=0 time=1.898s
+  MAS:      best_acc=0.8533 (vs_origin=+0.3567, vs_AT=+0.0400) status=COMPLETED ep=380 rounds=23 worker=518.458s llm=928.077s
+[36/38] 036_Circle_unstable_be8cf5568f1d (Circle/unstable, dev=cuda)
+  AT repo:  origin=0.8800 -> repaired=0.8700 (delta=-0.0100)
+  PT base:  best_acc=0.8900 status=COMPLETE ep=200 time=19.014s
+  MAS:      best_acc=0.8767 (vs_origin=-0.0033, vs_AT=+0.0067) status=COMPLETED ep=200 rounds=13 worker=264.633s llm=495.438s
+[37/38] 037_MNIST_not_converge_a754441a5e43 (MNIST/not_converge, dev=cuda)
+  AT repo:  origin=0.1219 -> repaired=0.9912 (delta=+0.8693)
+  PT base:  best_acc=0.1219 status=COMPLETE ep=100 time=819.819s
+  MAS:      best_acc=0.9899 (vs_origin=+0.8680, vs_AT=-0.0013) status=BUDGET_EXHAUSTED ep=75 rounds=19 worker=850.934s llm=831.59s
+[38/38] 038_CIFAR-10_explode_5a329fc804a7 (CIFAR-10/explode, dev=cuda)
+  AT repo:  origin=0.1000 -> repaired=0.7173 (delta=+0.6173)
+  PT base:  best_acc=0.1000 status=COMPLETE ep=50 time=874.298s
+  MAS:      best_acc=0.1000 (vs_origin=-0.0000, vs_AT=-0.6173) status=BUDGET_EXHAUSTED ep=41 rounds=12 worker=859.685s llm=574.014s
+
+=== COMPARISON SUMMARY (AUTOTRAINER vs MAS) ===
+Case                                 | Issue        | AT_Orig | AT_Fix  | MAS     | MAS-Orig | MAS-AT   | MAS_Status
+--------------------------------------------------------------------------------------------------------------------
+001_Blob_explode_86c9fb50f69b        | explode      |  0.4967 |  0.8433 |  0.8600 |  +0.3633 |  +0.0167 | COMPLETED
+002_CIFAR-10_explode_24f4eebff53e    | explode      |  0.1000 |       - |  0.7066 |  +0.6066 |        - | BUDGET_EXHAUSTED
+003_Circle_vanish_eab4125ad239       | vanish       |  0.5033 |  0.8467 |  0.7633 |  +0.2600 |  -0.0833 | COMPLETED
+004_MNIST_vanish_de9cba3530ce        | vanish       |  0.1135 |  0.9892 |  0.9848 |  +0.8713 |  -0.0044 | COMPLETED
+005_Circle_not_converge_863f97ee5552 | not_converge |  0.5633 |  0.8733 |  0.5233 |  -0.0400 |  -0.3500 | COMPLETED
+006_CIFAR-10_not_converge_06ba28bc33d2 | not_converge |  0.1216 |  0.6956 |  0.6636 |  +0.5420 |  -0.0320 | BUDGET_EXHAUSTED
+007_Blob_unstable_27244f57a791       | unstable     |  0.8600 |  0.8267 |  0.8533 |  -0.0067 |  +0.0267 | COMPLETED
+008_CIFAR-10_unstable_c73831df2399   | unstable     |  0.6107 |  0.6869 |  0.6971 |  +0.0864 |  +0.0102 | BUDGET_EXHAUSTED
+009_Circle_healthy_297b1bb9367e      | healthy      |       - |       - |  0.8700 |        - |        - | COMPLETED
+010_MNIST_healthy_256998b82423       | healthy      |       - |       - |  0.9888 |        - |        - | BUDGET_EXHAUSTED
+011_Blob_explode_53b2630a5486        | explode      |  0.4967 |  0.6200 |  0.8267 |  +0.3300 |  +0.2067 | COMPLETED
+012_Blob_not_converge_6c04e00a1fa9   | not_converge |  0.4067 |  0.7167 |  0.8533 |  +0.4467 |  +0.1367 | COMPLETED
+013_Blob_not_converge_66c102a7acc5   | not_converge |  0.4033 |  0.7867 |  0.8433 |  +0.4400 |  +0.0567 | COMPLETED
+014_Blob_not_converge_ca84ea7daac5   | not_converge |  0.3567 |  0.7400 |  0.3567 |  +0.0000 |  -0.3833 | COMPLETED
+015_Blob_vanish_dc24443ad831         | vanish       |  0.4967 |  0.7867 |  0.7933 |  +0.2967 |  +0.0067 | COMPLETED
+016_Blob_vanish_197315b2caed         | vanish       |  0.5033 |  0.5933 |  0.6233 |  +0.1200 |  +0.0300 | COMPLETED
+017_Circle_explode_8e5c01c91505      | explode      |  0.0000 |  0.7733 |  0.7200 |  +0.7200 |  -0.0533 | COMPLETED
+018_Circle_explode_5ac3aa8a4955      | explode      |  0.0000 |  0.7333 |  0.7367 |  +0.7367 |  +0.0033 | COMPLETED
+019_Circle_explode_fcf47e1b04da      | explode      |  0.0000 |  0.7533 |  0.8600 |  +0.8600 |  +0.1067 | COMPLETED
+020_Circle_not_converge_99c34e72dc2a | not_converge |  0.5067 |  0.7167 |  0.5200 |  +0.0133 |  -0.1967 | COMPLETED
+021_Circle_not_converge_2f3bf8979098 | not_converge |  0.4867 |  0.7967 |  0.4967 |  +0.0100 |  -0.3000 | COMPLETED
+022_Circle_unstable_8917340b375e     | unstable     |  0.8767 |  0.8600 |  0.8733 |  -0.0033 |  +0.0133 | COMPLETED
+023_Circle_vanish_e648d71ae3ab       | vanish       |  0.5033 |  0.7633 |  0.5033 |  +0.0000 |  -0.2600 | COMPLETED
+024_Circle_vanish_c8da2333c5bc       | vanish       |  0.5033 |  0.7067 |  0.7067 |  +0.2033 |  +0.0000 | COMPLETED
+025_Blob_healthy_5ebd017bdfa9        | healthy      |       - |       - |  0.8633 |        - |        - | COMPLETED
+026_Blob_healthy_04597f6b22b2        | healthy      |       - |       - |  0.5200 |        - |        - | COMPLETED
+027_CIFAR-10_healthy_c7b563508209    | healthy      |       - |       - |  0.6475 |        - |        - | BUDGET_EXHAUSTED
+028_CIFAR-10_healthy_439b5e7e0b01    | healthy      |       - |       - |  0.6768 |        - |        - | BUDGET_EXHAUSTED
+029_Circle_healthy_fe4b32a19c91      | healthy      |       - |       - |  0.8767 |        - |        - | COMPLETED
+030_MNIST_healthy_fc4fadd67524       | healthy      |       - |       - |  0.8947 |        - |        - | BUDGET_EXHAUSTED
+031_Blob_healthy_848ae8ef650f        | healthy      |       - |       - |  0.8533 |        - |        - | COMPLETED
+032_CIFAR-10_healthy_159f5c29b186    | healthy      |       - |       - |  0.7161 |        - |        - | BUDGET_EXHAUSTED
+033_MNIST_explode_8206fe3bcb5a       | explode      |  0.1135 |  0.9733 |  0.9881 |  +0.8746 |  +0.0148 | COMPLETED
+034_CIFAR-10_vanish_875d6d33d30a     | vanish       |  0.1000 |  0.6293 |  0.5869 |  +0.4869 |  -0.0424 | BUDGET_EXHAUSTED
+035_Blob_explode_4f8d170addab        | explode      |  0.4967 |  0.8133 |  0.8533 |  +0.3567 |  +0.0400 | COMPLETED
+036_Circle_unstable_be8cf5568f1d     | unstable     |  0.8800 |  0.8700 |  0.8767 |  -0.0033 |  +0.0067 | COMPLETED
+037_MNIST_not_converge_a754441a5e43  | not_converge |  0.1219 |  0.9912 |  0.9899 |  +0.8680 |  -0.0013 | BUDGET_EXHAUSTED
+038_CIFAR-10_explode_5a329fc804a7    | explode      |  0.1000 |  0.7173 |  0.1000 |  -0.0000 |  -0.6173 | BUDGET_EXHAUSTED
+
+Done 38 cases -> /kaggle/working/results/autotrainer_50_qwen4b_v4/benchmark_progress.json

@@ -1,0 +1,12 @@
+{
+  "mode": "mas",
+  "status": "BUDGET_EXHAUSTED",
+  "reason": "Insufficient budget for another complete epoch",
+  "epochs_completed": 41,
+  "rounds": 12,
+  "best_accuracy": 0.1,
+  "worker_seconds": 859.685,
+  "llm_seconds": 574.014,
+  "wall_seconds": 1435.836,
+  "best_checkpoint": "/kaggle/working/results/autotrainer_50_qwen4b_v4/038_CIFAR-10_explode_5a329fc804a7/mas/segments/main-after-0000/epoch-0005.pt"
+}

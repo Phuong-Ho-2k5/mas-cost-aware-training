@@ -1,0 +1,12 @@
+{
+  "mode": "baseline",
+  "status": "COMPLETE",
+  "epochs_completed": 50,
+  "best_accuracy": 0.1,
+  "final_accuracy": 0.1,
+  "best_val_loss": 2.302919543457031,
+  "final_val_loss": 2.30336900100708,
+  "seconds": 874.298,
+  "error": null,
+  "best_checkpoint": "/kaggle/working/results/autotrainer_50_qwen4b_v4/038_CIFAR-10_explode_5a329fc804a7/baseline/epoch-0022.pt"
+}
