@@ -1,0 +1,12 @@
+{
+  "mode": "mas",
+  "status": "COMPLETED",
+  "reason": "Configured epoch limit reached",
+  "epochs_completed": 400,
+  "rounds": 24,
+  "best_accuracy": 0.8566666666666667,
+  "worker_seconds": 528.266,
+  "llm_seconds": 781.836,
+  "wall_seconds": 1311.235,
+  "best_checkpoint": "/kaggle/working/results/autotrainer_50_qwen4b_v4/044_Circle_explode_b5fa455b4582/mas/rounds/round-008/control/epoch-0054.pt"
+}
