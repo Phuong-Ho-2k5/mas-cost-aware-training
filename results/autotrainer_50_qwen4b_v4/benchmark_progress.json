@@ -1,6 +1,6 @@
 {
   "mode": "both",
-  "count": 36,
+  "count": 37,
   "rows": [
     {
       "slug": "001_Blob_explode_86c9fb50f69b",
@@ -1224,6 +1224,40 @@
         "llm_seconds": 495.438,
         "wall_seconds": 760.584,
         "best_checkpoint": "/kaggle/working/results/autotrainer_50_qwen4b_v4/036_Circle_unstable_be8cf5568f1d/mas/segments/main-after-0045/epoch-0050.pt"
+      }
+    },
+    {
+      "slug": "037_MNIST_not_converge_a754441a5e43",
+      "case_id": "MNIST/repaired/config_random_037f0324-14ca-4664-9503-a754441a5e43",
+      "dataset": "MNIST",
+      "primary_issue": "not_converge",
+      "origin_best_acc": 0.12189999967813492,
+      "autotrainer_test_acc": 0.9911999702453613,
+      "device": "cuda",
+      "max_epochs": 100,
+      "baseline": {
+        "mode": "baseline",
+        "status": "COMPLETE",
+        "epochs_completed": 100,
+        "best_accuracy": 0.1219,
+        "final_accuracy": 0.1219,
+        "best_val_loss": 2.4556632709503172,
+        "final_val_loss": 2.4556632709503172,
+        "seconds": 819.819,
+        "error": null,
+        "best_checkpoint": "/kaggle/working/results/autotrainer_50_qwen4b_v4/037_MNIST_not_converge_a754441a5e43/baseline/epoch-0100.pt"
+      },
+      "mas": {
+        "mode": "mas",
+        "status": "BUDGET_EXHAUSTED",
+        "reason": "Insufficient budget for another complete epoch",
+        "epochs_completed": 75,
+        "rounds": 19,
+        "best_accuracy": 0.9899,
+        "worker_seconds": 850.934,
+        "llm_seconds": 831.59,
+        "wall_seconds": 1683.21,
+        "best_checkpoint": "/kaggle/working/results/autotrainer_50_qwen4b_v4/037_MNIST_not_converge_a754441a5e43/mas/rounds/round-006/control/epoch-0045.pt"
       }
     }
   ]
