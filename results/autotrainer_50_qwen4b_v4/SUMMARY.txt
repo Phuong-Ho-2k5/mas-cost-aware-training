@@ -1,25 +1,6 @@
+=== COMPARISON SUMMARY (AUTOTRAINER vs MAS) ===
 Case                                 | Issue        | AT_Orig | AT_Fix  | MAS     | MAS-Orig | MAS-AT   | MAS_Status
 --------------------------------------------------------------------------------------------------------------------
 001_Blob_explode_86c9fb50f69b        | explode      |  0.4967 |  0.8433 |  0.8600 |  +0.3633 |  +0.0167 | COMPLETED
-002_CIFAR-10_explode_24f4eebff53e    | explode      |  0.1000 |       - |  0.7066 |  +0.6066 |        - | BUDGET_EXHAUSTED
-003_Circle_vanish_eab4125ad239       | vanish       |  0.5033 |  0.8467 |  0.7633 |  +0.2600 |  -0.0833 | COMPLETED
-004_MNIST_vanish_de9cba3530ce        | vanish       |  0.1135 |  0.9892 |  0.9848 |  +0.8713 |  -0.0044 | COMPLETED
-005_Circle_not_converge_863f97ee5552 | not_converge |  0.5633 |  0.8733 |  0.5233 |  -0.0400 |  -0.3500 | COMPLETED
-006_CIFAR-10_not_converge_06ba28bc33d2 | not_converge |  0.1216 |  0.6956 |  0.6636 |  +0.5420 |  -0.0320 | BUDGET_EXHAUSTED
-007_Blob_unstable_27244f57a791       | unstable     |  0.8600 |  0.8267 |  0.8533 |  -0.0067 |  +0.0267 | COMPLETED
-008_CIFAR-10_unstable_c73831df2399   | unstable     |  0.6107 |  0.6869 |  0.6971 |  +0.0864 |  +0.0102 | BUDGET_EXHAUSTED
-009_Circle_healthy_297b1bb9367e      | healthy      |       - |       - |  0.8700 |        - |        - | COMPLETED
-010_MNIST_healthy_256998b82423       | healthy      |       - |       - |  0.9888 |        - |        - | BUDGET_EXHAUSTED
-011_Blob_explode_53b2630a5486        | explode      |  0.4967 |  0.6200 |  0.8267 |  +0.3300 |  +0.2067 | COMPLETED
-012_Blob_not_converge_6c04e00a1fa9   | not_converge |  0.4067 |  0.7167 |  0.8533 |  +0.4467 |  +0.1367 | COMPLETED
-013_Blob_not_converge_66c102a7acc5   | not_converge |  0.4033 |  0.7867 |  0.8433 |  +0.4400 |  +0.0567 | COMPLETED
-014_Blob_not_converge_ca84ea7daac5   | not_converge |  0.3567 |  0.7400 |  0.3567 |  +0.0000 |  -0.3833 | COMPLETED
-015_Blob_vanish_dc24443ad831         | vanish       |  0.4967 |  0.7867 |  0.7933 |  +0.2967 |  +0.0067 | COMPLETED
-016_Blob_vanish_197315b2caed         | vanish       |  0.5033 |  0.5933 |  0.6233 |  +0.1200 |  +0.0300 | COMPLETED
-017_Circle_explode_8e5c01c91505      | explode      |  0.0000 |  0.7733 |  0.7200 |  +0.7200 |  -0.0533 | COMPLETED
-018_Circle_explode_5ac3aa8a4955      | explode      |  0.0000 |  0.7333 |  0.7367 |  +0.7367 |  +0.0033 | COMPLETED
-019_Circle_explode_fcf47e1b04da      | explode      |  0.0000 |  0.7533 |  0.8600 |  +0.8600 |  +0.1067 | COMPLETED
-020_Circle_not_converge_99c34e72dc2a | not_converge |  0.5067 |  0.7167 |  0.5200 |  +0.0133 |  -0.1967 | COMPLETED
-021_Circle_not_converge_2f3bf8979098 | not_converge |  0.4867 |  0.7967 |  0.4967 |  +0.0100 |  -0.3000 | COMPLETED
-022_Circle_unstable_8917340b375e     | unstable     |  0.8767 |  0.8600 |  0.8733 |  -0.0033 |  +0.0133 | COMPLETED
-023_Circle_vanish_e648d71ae3ab       | vanish       |  0.5033 |  0.7633 |  0.5033 |  +0.0000 |  -0.2600 | COMPLETED
+
+Done 1 cases -> /kaggle/working/results/autotrainer_50_qwen4b_v4/benchmark_progress.json
